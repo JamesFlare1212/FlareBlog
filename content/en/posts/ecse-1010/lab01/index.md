@@ -130,7 +130,7 @@ We will check if the experimental results fit these expectations.
 
 ### Simulation
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%201%20-%20Simulation.avif" caption="Proof of Concept - Omega Lab 01 - 1 - Simulation" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%201%20-%20Simulation.avif" alt="Proof of Concept - Omega Lab 01 - 1 - Simulation" caption="Proof of Concept - Omega Lab 01 - 1 - Simulation" width=600px >}}
 
 ```text
        --- Operating Point ---
@@ -147,19 +147,19 @@ I(V1):     -0.000243902     device_current
 
 ### Measurement
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%201%20-%20Measurement.avif" caption="Proof of Concept - Omega Lab 01 - 1 - Measurement" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%201%20-%20Measurement.avif" alt="Proof of Concept - Omega Lab 01 - 1 - Measurement" caption="Proof of Concept - Omega Lab 01 - 1 - Measurement" width=600px >}}
 
 $V(R1) = 2.4963V$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%201%20-%20Measurement%20-%201.avif" caption="Proof of Concept - Omega Lab 01 - 1 - Measurement - 1" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%201%20-%20Measurement%20-%201.avif" alt="Proof of Concept - Omega Lab 01 - 1 - Measurement - 1" caption="Proof of Concept - Omega Lab 01 - 1 - Measurement - 1" width=800px >}}
 
 $V(R2) = V(R3) = 166.5mV$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%201%20-%20Measurement%20-%202.avif" caption="Proof of Concept - Omega Lab 01 - 1 - Measurement - 2" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%201%20-%20Measurement%20-%202.avif" alt="Proof of Concept - Omega Lab 01 - 1 - Measurement - 2" caption="Proof of Concept - Omega Lab 01 - 1 - Measurement - 2" width=800px >}}
 
 $V(R4) = 2.4616V$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%201%20-%20Measurement%20-%203.avif" caption="Proof of Concept - Omega Lab 01 - 1 - Measurement - 3" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%201%20-%20Measurement%20-%203.avif" alt="Proof of Concept - Omega Lab 01 - 1 - Measurement - 3" caption="Proof of Concept - Omega Lab 01 - 1 - Measurement - 3" width=800px >}}
 
 ### Discussion
 
@@ -337,7 +337,7 @@ In conclusion, the simulation 100% fit the KCL and KVL. The experimental data is
 
 ### Circuit Schematic
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Schematic.avif" caption="Proof of Concept - Omega Lab 01 - 2 - Schematic" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Schematic.avif" alt="Proof of Concept - Omega Lab 01 - 2 - Schematic" caption="Proof of Concept - Omega Lab 01 - 2 - Schematic" width=600px >}}
 
 ### Description
 
@@ -361,7 +361,7 @@ We know that $V_1 + V_2 = 5$ and $1 \cdot V_1 = 1 \cdot V_2$. So, we should expe
 
 ### Simulation
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Simulation.avif" caption="Proof of Concept - Omega Lab 01 - 2 - Simulation" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Simulation.avif" alt="Proof of Concept - Omega Lab 01 - 2 - Simulation" caption="Proof of Concept - Omega Lab 01 - 2 - Simulation" width=600px >}}
 
 ```text
        --- Operating Point ---
@@ -375,15 +375,15 @@ I(V1):     -0.00025     device_current
 
 ### Measurement
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement.avif" caption="Proof of Concept - Omega Lab 01 - 2 - Measurement" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement.avif" alt="Proof of Concept - Omega Lab 01 - 2 - Measurement" caption="Proof of Concept - Omega Lab 01 - 2 - Measurement" width=600px >}}
 
 $V(R1) = 2.5539V$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement%20-%201.avif" caption="Proof of Concept - Omega Lab 01 - 2 - Measurement - 1" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement%20-%201.avif" alt="Proof of Concept - Omega Lab 01 - 2 - Measurement - 1" caption="Proof of Concept - Omega Lab 01 - 2 - Measurement - 1" width=800px >}}
 
 $V(R2) = 2.5204V$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement%20-%202.avif" caption="Proof of Concept - Omega Lab 01 - 2 - Measurement - 2" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement%20-%202.avif" alt="Proof of Concept - Omega Lab 01 - 2 - Measurement - 2" caption="Proof of Concept - Omega Lab 01 - 2 - Measurement - 2" width=800px >}}
 
 ### Discussion
 
@@ -438,7 +438,7 @@ In conclusion, the simulation 100% fits the Voltage Divider theoretic formula. A
 
 ### Circuit Schematic
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Schematic.avif" caption="Proof of Concept - Omega Lab 01 - 2 - Schematic" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Schematic.avif" alt="Proof of Concept - Omega Lab 01 - 2 - Schematic" caption="Proof of Concept - Omega Lab 01 - 2 - Schematic" width=600px >}}
 
 ### Description
 
@@ -490,7 +490,7 @@ We expect $I(R1)$ and $I(R2)$ to be $0.00025A$.
 
 ### Simulation
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Simulation.avif" caption="Proof of Concept - Omega Lab 01 - 2 - Simulation" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Simulation.avif" alt="Proof of Concept - Omega Lab 01 - 2 - Simulation" caption="Proof of Concept - Omega Lab 01 - 2 - Simulation" width=600px >}}
 
 ```text
        --- Operating Point ---
@@ -504,15 +504,15 @@ I(V1):     -0.00025     device_current
 
 ### Measurement
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement.avif" caption="Proof of Concept - Omega Lab 01 - 2 - Measurement" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement.avif" alt="Proof of Concept - Omega Lab 01 - 2 - Measurement" caption="Proof of Concept - Omega Lab 01 - 2 - Measurement" width=600px >}}
 
 $V(R1) = 2.5539V$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement%20-%201.avif" caption="Proof of Concept - Omega Lab 01 - 2 - Measurement - 1" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement%20-%201.avif" alt="Proof of Concept - Omega Lab 01 - 2 - Measurement - 1" caption="Proof of Concept - Omega Lab 01 - 2 - Measurement - 1" width=800px >}}
 
 $V(R2) = 2.5204V$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement%20-%202.avif" caption="Proof of Concept - Omega Lab 01 - 2 - Measurement - 2" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement%20-%202.avif" alt="Proof of Concept - Omega Lab 01 - 2 - Measurement - 2" caption="Proof of Concept - Omega Lab 01 - 2 - Measurement - 2" width=800px >}}
 
 ### Discussion
 
@@ -566,7 +566,7 @@ In conclusion, the simulation 100% fits the feature of current in series circuit
 
 ### Circuit Schematic
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Schematic.avif" caption="Proof of Concept - Omega Lab 01 - 4 - Schematic" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Schematic.avif" alt="Proof of Concept - Omega Lab 01 - 4 - Schematic" caption="Proof of Concept - Omega Lab 01 - 4 - Schematic" width=600px >}}
 
 ### Description
 
@@ -647,7 +647,7 @@ We can check this to double confirm our result.
 
 ### Simulation
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Simulation.avif" caption="Proof of Concept - Omega Lab 01 - 4 - Simulation" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Simulation.avif" alt="Proof of Concept - Omega Lab 01 - 4 - Simulation" caption="Proof of Concept - Omega Lab 01 - 4 - Simulation" width=600px >}}
 
 ```text
        --- Operating Point ---
@@ -660,11 +660,11 @@ I(V1):     -0.001     device_current
 
 ### Measurement
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Measurement.avif" caption="Proof of Concept - Omega Lab 01 - 4 - Measurement" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Measurement.avif" alt="Proof of Concept - Omega Lab 01 - 4 - Measurement" caption="Proof of Concept - Omega Lab 01 - 4 - Measurement" width=600px >}}
 
 $V(R1)=V(R2)=5.0305V$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Measurement%20-%201.avif" caption="Proof of Concept - Omega Lab 01 - 4 - Measurement - 1" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Measurement%20-%201.avif" alt="Proof of Concept - Omega Lab 01 - 4 - Measurement - 1" caption="Proof of Concept - Omega Lab 01 - 4 - Measurement - 1" width=800px >}}
 
 ### Discussion
 
@@ -784,7 +784,7 @@ In conclusion, we checked the simulation 100% fit the Analysis' expectation. And
 
 ### Circuit Schematic
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Schematic.avif" caption="Proof of Concept - Omega Lab 01 - 4 - Schematic" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Schematic.avif" alt="Proof of Concept - Omega Lab 01 - 4 - Schematic" caption="Proof of Concept - Omega Lab 01 - 4 - Schematic" width=600px >}}
 
 ### Description
 
@@ -916,7 +916,7 @@ $$
 
 ### Simulation
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Simulation.avif" caption="Proof of Concept - Omega Lab 01 - 4 - Simulation" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Simulation.avif" alt="Proof of Concept - Omega Lab 01 - 4 - Simulation" caption="Proof of Concept - Omega Lab 01 - 4 - Simulation" width=600px >}}
 
 ```text
        --- Operating Point ---
@@ -929,11 +929,11 @@ I(V1):     -0.001     device_current
 
 ### Measurement
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Measurement.avif" caption="Proof of Concept - Omega Lab 01 - 4 - Measurement" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Measurement.avif" alt="Proof of Concept - Omega Lab 01 - 4 - Measurement" caption="Proof of Concept - Omega Lab 01 - 4 - Measurement" width=600px >}}
 
 $V(R1)=V(R2)=5.0305V$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Measurement%20-%201.avif" caption="Proof of Concept - Omega Lab 01 - 4 - Measurement - 1" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Measurement%20-%201.avif" alt="Proof of Concept - Omega Lab 01 - 4 - Measurement - 1" caption="Proof of Concept - Omega Lab 01 - 4 - Measurement - 1" width=800px >}}
 
 ### Discussion
 
@@ -1027,7 +1027,7 @@ In conclusion, we checked the simulation 100% fit the Analysis' expectation. And
 
 ### Circuit Schematic
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Schematic.avif" caption="Proof of Concept - Omega Lab 01 - 6 - Schematic" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Schematic.avif" alt="Proof of Concept - Omega Lab 01 - 6 - Schematic" caption="Proof of Concept - Omega Lab 01 - 6 - Schematic" width=800px >}}
 
 ### Description
 
@@ -1078,25 +1078,25 @@ $$
 
 ### Simulation
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Simulation.avif" caption="Proof of Concept - Omega Lab 01 - 6 - Simulation" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Simulation.avif" alt="Proof of Concept - Omega Lab 01 - 6 - Simulation" caption="Proof of Concept - Omega Lab 01 - 6 - Simulation" width=800px >}}
 
 We got a curve shows the relationship between the temperature and resistance in range of $T = 0 \degree C$ to $T = 40 \degree C$
 
 For $T = 29.12 \degree C$, $V$ should be $4.465V$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Simulation%20-%201.avif" caption="Proof of Concept - Omega Lab 01 - 6 - Simulation - 1" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Simulation%20-%201.avif" alt="Proof of Concept - Omega Lab 01 - 6 - Simulation - 1" caption="Proof of Concept - Omega Lab 01 - 6 - Simulation - 1" width=800px >}}
 
 For $T = 27.3 \degree C$, $V$ should be $4.501V$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Simulation%20-%202.avif" caption="Proof of Concept - Omega Lab 01 - 6 - Simulation - 2" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Simulation%20-%202.avif" alt="Proof of Concept - Omega Lab 01 - 6 - Simulation - 2" caption="Proof of Concept - Omega Lab 01 - 6 - Simulation - 2" width=800px >}}
 
 For $T = 30.25 \degree C$, $V$ should be $4.441V$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Simulation%20-%203.avif" caption="Proof of Concept - Omega Lab 01 - 6 - Simulation - 3" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Simulation%20-%203.avif" alt="Proof of Concept - Omega Lab 01 - 6 - Simulation - 3" caption="Proof of Concept - Omega Lab 01 - 6 - Simulation - 3" width=800px >}}
 
 ### Measurement
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Measurement.avif" caption="Proof of Concept - Omega Lab 01 - 6 - Measurement" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Measurement.avif" alt="Proof of Concept - Omega Lab 01 - 6 - Measurement" caption="Proof of Concept - Omega Lab 01 - 6 - Measurement" width=600px >}}
 
 We used the math function in Scope with
 
@@ -1114,21 +1114,21 @@ which $T_1$ is the temperature reading we want.
 
 Then, we calibrate the thermistor with another thermometer at $24 \degree C$.
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Measurement%20-%202.avif" caption="Proof of Concept - Omega Lab 01 - 6 - Measurement - 2" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Measurement%20-%202.avif" alt="Proof of Concept - Omega Lab 01 - 6 - Measurement - 2" caption="Proof of Concept - Omega Lab 01 - 6 - Measurement - 2" width=800px >}}
 
 Later on, we toke three more reading
 
 $V = 4.465V, T = 29.12 \degree C$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Measurement%20-%201.avif" caption="Proof of Concept - Omega Lab 01 - 6 - Measurement - 1" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Measurement%20-%201.avif" alt="Proof of Concept - Omega Lab 01 - 6 - Measurement - 1" caption="Proof of Concept - Omega Lab 01 - 6 - Measurement - 1" width=800px >}}
 
 $V = 4.502V, T = 27.3 \degree C$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Measurement%20-%203.avif" caption="Proof of Concept - Omega Lab 01 - 6 - Measurement - 3" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Measurement%20-%203.avif" alt="Proof of Concept - Omega Lab 01 - 6 - Measurement - 3" caption="Proof of Concept - Omega Lab 01 - 6 - Measurement - 3" width=800px >}}
 
 $V = 4.441V, T = 30.25 \degree C$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Measurement%20-%204.avif" caption="Proof of Concept - Omega Lab 01 - 6 - Measurement - 4" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Measurement%20-%204.avif" alt="Proof of Concept - Omega Lab 01 - 6 - Measurement - 4" caption="Proof of Concept - Omega Lab 01 - 6 - Measurement - 4" width=800px >}}
 
 ### Discussion
 

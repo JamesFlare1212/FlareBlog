@@ -73,7 +73,7 @@ $$
 
 We will represent the data inside our Matrix class by using a two-dimensional array. Because a matrix may be any size, you will need to use dynamic memory for this task. The same matrix shown above can be represented like so:
 
-{{< image src="matrix1_array.avif" width="480px" caption="4*3 matrix array representation" >}}
+{{< image src="matrix1_array.avif" width="560px" caption="4*3 matrix array representation" >}}
 
 We will denote $a_{i,j}$ as the value in matrix $A$ that is in row $i$ and column $j$. So a general matrix can be described as:
 

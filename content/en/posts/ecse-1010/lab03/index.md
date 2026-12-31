@@ -66,7 +66,7 @@ To determine the time domain signal and frequency spectrum of summing 3 sinusoid
 
 For example, Sine Wave $250Hz$, $500Hz$ and $750Hz$ should have a result of time domain like
 
-{{< image src="P1-1-b.avif" caption="P1-1-b" width=600px >}}
+{{< image src="P1-1-b.avif" caption="P1-1-b" width=800px >}}
 
 For the frequency domain, it should be like
 
@@ -76,11 +76,11 @@ Since the sum is made by 3 single sine wave.
 
 ### Simulation
 
-{{< image src="P1-2-a.avif" caption="P1-2-a" width=600px >}}
+{{< image src="P1-2-a.avif" caption="P1-2-a" width=800px >}}
 
-{{< image src="P1-1-b.avif" caption="P1-1-b" width=600px >}}
+{{< image src="P1-1-b.avif" caption="P1-1-b" width=800px >}}
 
-{{< image src="P1-1-a.avif" caption="P1-1-a" width=600px >}}
+{{< image src="P1-1-a.avif" caption="P1-1-a" width=700px >}}
 
 ### Discussion
 
@@ -102,15 +102,15 @@ We can pick the most strong signal in frequency spectrum. That should be the two
 
 Let's load [Mystery Signal Audio File](lab03_mystery_signal.wav)
 
-{{< image src="P2-2-a.avif" caption="P2-2-a" width=600px >}}
+{{< image src="P2-2-a.avif" caption="P2-2-a" width=800px >}}
 
 The time domain looks like
 
-{{< image src="P2-1-a.avif" caption="P2-1-a" width=600px >}}
+{{< image src="P2-1-a.avif" caption="P2-1-a" width=800px >}}
 
 And the frequency domain looks like
 
-{{< image src="P2-1-b.avif" caption="P2-1-b" width=600px >}}
+{{< image src="P2-1-b.avif" caption="P2-1-b" width=700px >}}
 
 ### Discussion
 
@@ -164,7 +164,7 @@ $$
 
 ### Simulation & Discussion
 
-{{< image src="P3-2-a.avif" caption="P3-2-a" width=600px >}}
+{{< image src="P3-2-a.avif" caption="P3-2-a" width=800px >}}
 
 Use the peak finder, the top 5 positive frequency are
 
@@ -178,19 +178,19 @@ Use the peak finder, the top 5 positive frequency are
 
 Then, build a layout with 5 basic wave instead of 2 for better result
 
-{{< image src="P3-2-b.avif" caption="P3-2-b" width=600px >}}
+{{< image src="P3-2-b.avif" caption="P3-2-b" width=800px >}}
 
 Let's check the result
 
-{{< image src="P3-2-c.avif" caption="P3-2-c" width=600px >}}
+{{< image src="P3-2-c.avif" caption="P3-2-c" width=800px >}}
 
 The power is not exactly matched, since they were adjusted by hand. But they are close, and get a result reconstructing signal of time domain like
 
-{{< image src="P3-2-d.avif" caption="P3-2-d" width=600px >}}
+{{< image src="P3-2-d.avif" caption="P3-2-d" width=800px >}}
 
 Compare our reconstructing signal to the original signal, they share the same period and shape.
 
-{{< image src="P2-1-a.avif" caption="P2-1-a" width=600px >}}
+{{< image src="P2-1-a.avif" caption="P2-1-a" width=800px >}}
 
 The different in detail may due to leak of more basic type of waves and different power of basic type of waves.
 
@@ -204,7 +204,7 @@ For low-pass filter
 
 For high-pass filter
 
-{{< image src="P4-1-b.avif" caption="P4-1-b" width=600px >}}
+{{< image src="P4-1-b.avif" caption="P4-1-b" width=585px >}}
 
 ### Description
 
@@ -240,7 +240,7 @@ For low-pass filter
 
 We got a cut off frequency around $82.37kHz$
 
-{{< image src="P4-3-a-b.avif" caption="P4-3-a-b" width=600px >}}
+{{< image src="P4-3-a-b.avif" caption="P4-3-a-b" width=800px >}}
 
 For high-pass filter
 
@@ -248,7 +248,7 @@ For high-pass filter
 
 We got a cut off frequency around $80.69kHz$
 
-{{< image src="P4-3-b-b.avif" caption="P4-3-b-b" width=600px >}}
+{{< image src="P4-3-b-b.avif" caption="P4-3-b-b" width=800px >}}
 
 ### Measurement
 
@@ -258,7 +258,7 @@ I am using the network analyzer to draw a frequency respond diagram. For low-pas
 
 We got a cut off frequency around $79.48kHz$
 
-{{< image src="P4-4-a.avif" caption="P4-4-a" width=600px >}}
+{{< image src="P4-4-a.avif" caption="P4-4-a" width=800px >}}
 
 For high-pass filter
 
@@ -266,7 +266,7 @@ For high-pass filter
 
 We got a cut off frequency around $80.98kHz$
 
-{{< image src="P4-4-b.avif" caption="P4-4-b" width=600px >}}
+{{< image src="P4-4-b.avif" caption="P4-4-b" width=800px >}}
 
 ### Discussion
 
@@ -280,15 +280,15 @@ We are going to find out the leading signal of the given signal and try to recon
 
 ### Analysis
 
-{{< image src="P5-1-a.avif" caption="P5-1-a" width=600px >}}
+{{< image src="P5-1-a.avif" caption="P5-1-a" width=800px >}}
 
-{{< image src="P5-1-b.avif" caption="P5-1-b" width=600px >}}
+{{< image src="P5-1-b.avif" caption="P5-1-b" width=800px >}}
 
 We used high-pass and low-pass filter to split two frequencies within a signal up. We ran these two frequencies, the original signal, and the two frequencies summed into the spectrum analyzer. We see the sum of the two filtered frequencies is fit to the original.
 
 Then, we point out the main frequency from [splay](splay.zip)
 
-{{< image src="P5-2-a.avif" caption="P5-2-a" width=600px >}}
+{{< image src="P5-2-a.avif" caption="P5-2-a" width=700px >}}
 
 which are
 
@@ -299,13 +299,13 @@ which are
 
 Then, we reconstructed it.
 
-{{< image src="P5-2-b.avif" caption="P5-2-b" width=600px >}}
+{{< image src="P5-2-b.avif" caption="P5-2-b" width=800px >}}
 
 They have identical shape and frequency domain.
 
-{{< image src="P5-2-d.avif" caption="P5-2-d" width=600px >}}
+{{< image src="P5-2-d.avif" caption="P5-2-d" width=800px >}}
 
-{{< image src="P5-2-d.avif" caption="P5-2-d" width=600px >}}
+{{< image src="P5-2-d.avif" caption="P5-2-d" width=800px >}}
 
 ## 6. Prove the Concept of Filtering Out or Isolating a Particular Range of Frequencies of a Signal
 
@@ -317,7 +317,7 @@ We are going to simulate the LP filter and using Simulink to create a mid-pass f
 
 We simulated a low-pass filter. Red is the raw signal, and the black is the filtered signal. As we can see, part of signal got removed.
 
-{{< image src="P6-2-a.avif" caption="P6-2-a" width=600px >}}
+{{< image src="P6-2-a.avif" caption="P6-2-a" width=800px >}}
 
 With the formula of
 
@@ -338,11 +338,11 @@ $$
 
 Our audio file was that of Mary Had a Little Lamb. We wanted to hear a higher pitched version of it.
 
-{{< image src="P6-1-a.avif" caption="P6-1-a" width=600px >}}
+{{< image src="P6-1-a.avif" caption="P6-1-a" width=800px >}}
 
 by applying a Mid-pass filter from $800Hz$ to $1700Hz$, we are able to remove part of the signal and able to hear about the sound. We isolate a specific, higher range of the song.
 We end up with a higher pitched version of the song and some high pitched screechy sound accompanying it. The higher pitched version is also less loud.
 
-{{< image src="P6-1-b.avif" caption="P6-1-b" width=600px >}}
+{{< image src="P6-1-b.avif" caption="P6-1-b" width=800px >}}
 
-{{< image src="P6-1-c.avif" caption="P6-1-c" width=600px >}}
+{{< image src="P6-1-c.avif" caption="P6-1-c" width=700px >}}

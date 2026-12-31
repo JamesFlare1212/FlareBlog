@@ -52,7 +52,7 @@ repost:
 
 ### Circuit Schematic
 
-{{< image src="figure-1-1.png" caption="Figure 1.1 - Schematic" width=600px >}}
+{{< image src="figure-1-1.png" caption="Figure 1.1 - Schematic" width=720px >}}
 
 ### Description
 
@@ -120,7 +120,7 @@ Equivalently: $V_{in}=12\cdot \frac{R_{LDR}}{R_3+R_{LDR}}=12\cdot \frac{2}{3}=8\
 
 Running LTSpice with following config
 
-{{< image src="figure-1-1.png" caption="Figure 1.2 - Simulation" width=600px >}}
+{{< image src="figure-1-1.png" caption="Figure 1.2 - Simulation" width=720px >}}
 
 We got this result
 
@@ -148,11 +148,11 @@ we powered with 12V DC as initially designed.
 
 Then measured the $V_{ref} = 6.066 \text{ V}$
 
-{{< image src="figure-1-4.avif" caption="Figure 1.5 - Experimental" width=600px >}}
+{{< image src="figure-1-4.avif" caption="Figure 1.5 - Experimental" width=480px >}}
 
 and the $V_{in} = 7.967 \text{ V}$
 
-{{< image src="figure-1-5.avif" caption="Figure 1.6 - Experimental" width=600px >}}
+{{< image src="figure-1-5.avif" caption="Figure 1.6 - Experimental" width=480px >}}
 
 ### Discussion
 
@@ -186,7 +186,7 @@ Why the measurement differs from the ideal (most likely causes)
 
 ### Circuit Schematic
 
-{{< image src="figure-2-1.png" caption="Figure 2.1 - Schematic" width=600px >}}
+{{< image src="figure-2-1.png" caption="Figure 2.1 - Schematic" width=720px >}}
 
 ### Description
 
@@ -249,7 +249,7 @@ $$
 
 ### Simulation
 
-{{< image src="figure-2-1.png" caption="Figure 2.1 - Simulation" width=600px >}}
+{{< image src="figure-2-1.png" caption="Figure 2.1 - Simulation" width=720px >}}
 
 ```text
          --- Operating Point ---
@@ -281,7 +281,7 @@ we powered with 12V DC as initially designed.
 
 Then measured the $V_{out} = 11.454 \text{ V}$
 
-{{< image src="figure-2-3.avif" caption="Figure 2.4 - Experimental" width=600px >}}
+{{< image src="figure-2-3.avif" caption="Figure 2.4 - Experimental" width=480px >}}
 
 ### Discussion
 

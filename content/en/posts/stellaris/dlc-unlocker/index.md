@@ -73,11 +73,11 @@ This can avoid the problem I mentioned above and should be general-purpose. Firs
 
 Afterwards, run `CreamInstaller.exe`. Select Stellaris
 
-{{< image src="creaminstaller-scan.avif" width="680px" caption="CreamInstaller - Scan" >}}
+{{< image src="creaminstaller-scan.avif" width="760px" caption="CreamInstaller - Scan" >}}
 
 Load and check the corresponding DLCs; recommending against checking "Use SmokeAPI" here
 
-{{< image src="creaminstaller-load.avif" width="680px" caption="CreamInstaller - Load" >}}
+{{< image src="creaminstaller-load.avif" width="760px" caption="CreamInstaller - Load" >}}
 
  Finally, generate and install
 

@@ -255,11 +255,11 @@ Flash Attention must be enabled. I recommend setting `OLLAMA_KV_CACHE_TYPE` to `
 
 To set environment variables on Windows 11, go to "Advanced System Settings," then choose "Environment Variables."
 
-{{< image src="system-properties.avif" width="320px" caption="System Properties" >}}
+{{< image src="system-properties.avif" width="400px" caption="System Properties" >}}
 
 After that, select "New" to add a new variable. Restart Ollama for changes to take effect.
 
-{{< image src="environment-variables.avif" width="480px" caption="Environment Variables" >}}
+{{< image src="environment-variables.avif" width="600px" caption="Environment Variables" >}}
 
 ### MacOS
 

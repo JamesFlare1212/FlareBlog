@@ -62,7 +62,7 @@ repost:
 
 Let's pick two resistor. The first one is
 
-{{< figure src="P1-1-b.avif" caption="P1-1-b" width=600px >}}
+{{< image src="P1-1-b.avif" alt="P1-1-b" caption="P1-1-b" width=600px >}}
 
 4-Band Color Code: Orange, Orange, Brown, Gold
 
@@ -74,7 +74,7 @@ $$
 
 have a check
 
-{{< image src="P1-1-b-2.avif" caption="P1-1-b-2" width=600px >}}
+{{< image src="P1-1-b-2.avif" caption="P1-1-b-2" width=700px >}}
 
 The second one is
 
@@ -90,7 +90,7 @@ $$
 
 have a check
 
-{{< image src="P1-1-c-2.avif" caption="P1-1-c-2" width=600px >}}
+{{< image src="P1-1-c-2.avif" caption="P1-1-c-2" width=700px >}}
 
 ### Analysis
 
@@ -100,11 +100,11 @@ Using the idea of linear function, we know the slope is $\frac{\Delta X}{\Delta 
 
 If we take $R_1 = 10 \Omega$,  $R_2 = 100 \Omega$ (As the simulation set). We should got.
 
-{{< image src="P1-2-a.avif" caption="P1-2-a" width=600px >}}
+{{< image src="P1-2-a.avif" caption="P1-2-a" width=800px >}}
 
 If we plot them together, we got
 
-{{< image src="P1-2-b.avif" caption="P1-2-b" width=600px >}}
+{{< image src="P1-2-b.avif" caption="P1-2-b" width=800px >}}
 
 Here is the data table
 
@@ -119,7 +119,7 @@ Here is the data table
 
 ### Simulation
 
-{{< image src="P1-3-a.avif" caption="P1-3-a" width=600px >}}
+{{< image src="P1-3-a.avif" caption="P1-3-a" width=800px >}}
 
 ### Measurement
 
@@ -143,7 +143,7 @@ Let's begin
 
 For $V+ = 0.5V$, we got
 
-{{< image src="P1-4-c.avif" caption="P1-4-c" width=600px >}}
+{{< image src="P1-4-c.avif" caption="P1-4-c" width=800px >}}
 
 {{< image src="P1-4-c-2.avif" caption="P1-4-c-2" width=600px >}}
 
@@ -190,7 +190,7 @@ grid on;
 
 we got the plot of $R1$ and $R2$
 
-{{< image src="P1-4-d.svg" caption="P1-4-d" width=600px >}}
+{{< image src="P1-4-d.svg" caption="P1-4-d" width=700px >}}
 
 Now, let's create a fit line for both. It's needed to find out the slope ($R=V/I$). To do that, we changed the code a bit into
 
@@ -251,7 +251,7 @@ Resistance of R2: 1069.374 ohms
 
 and the plots
 
-{{< image src="P1-4-e.svg" caption="P1-4-e" width=600px >}}
+{{< image src="P1-4-e.svg" caption="P1-4-e" width=700px >}}
 
 Check this result from multimeter's reading of resistance
 
@@ -294,11 +294,11 @@ As the datasheet of [QED123](https/www.onsemi.com/pdf/datasheet/qed123-d.pdf) sa
 
 We just plot them into a standard diode $IV$ characteristic diagram and get
 
-{{< image src="P2-2-a.avif" caption="P2-2-a" width=600px >}}
+{{< image src="P2-2-a.avif" caption="P2-2-a" width=570px >}}
 
 ### Simulation
 
-{{< image src="P3-3-a.avif" caption="P2-3-a" width=600px >}}
+{{< image src="P3-3-a.avif" caption="P2-3-a" width=800px >}}
 
 The turn on voltage of 1N914 is about $0.7V$
 
@@ -308,7 +308,7 @@ The turn on voltage of 1N914 is about $0.7V$
 
 We create a trig wave like
 
-{{< image src="P3-4-b.avif" caption="P3-4-b" width=600px >}}
+{{< image src="P3-4-b.avif" caption="P3-4-b" width=800px >}}
 
 with amplitude to 5V (10 volts peak to peak), frequency to 200 Hz, and phase to 90 degrees.
 
@@ -318,11 +318,11 @@ Then, we use channel 1 to find out the current using the math function in scope
 C1/330*1000
 ```
 
-{{< image src="P3-4-b-2.avif" caption="P3-4-b-2" width=600px >}}
+{{< image src="P3-4-b-2.avif" caption="P3-4-b-2" width=800px >}}
 
 and the $IV$ Curve
 
-{{< image src="P3-4-b-3.avif" caption="P3-4-b-3" width=600px >}}
+{{< image src="P3-4-b-3.avif" caption="P3-4-b-3" width=800px >}}
 
 with this MATLAB Code,
 
@@ -346,7 +346,7 @@ grid on;
 
 we got
 
-{{< image src="P2-4-c-2.svg" caption="P2-4-c-2" width=600px >}}
+{{< image src="P2-4-c-2.svg" caption="P2-4-c-2" width=700px >}}
 
 ### Discussion
 
@@ -380,11 +380,11 @@ As the datasheet of [QED123](https/www.onsemi.com/pdf/datasheet/qed123-d.pdf) sa
 
 We just plot them into a standard diode $IV$ characteristic diagram and get
 
-{{< image src="P2-2-a.avif" caption="P2-2-a" width=600px >}}
+{{< image src="P2-2-a.avif" caption="P2-2-a" width=570px >}}
 
 ### Simulation
 
-{{< image src="P3-3-a.avif" caption="P3-3-a" width=600px >}}
+{{< image src="P3-3-a.avif" caption="P3-3-a" width=800px >}}
 
 The turn on voltage of 1N914 is about $0.7V$
 
@@ -394,7 +394,7 @@ The turn on voltage of 1N914 is about $0.7V$
 
 We create a trig wave like
 
-{{< image src="P3-4-b.avif" caption="P3-4-b" width=600px >}}
+{{< image src="P3-4-b.avif" caption="P3-4-b" width=800px >}}
 
 with amplitude to 5V (10 volts peak to peak), frequency to 200 Hz, and phase to 90 degrees.
 
@@ -404,11 +404,11 @@ Then, we use channel 1 to find out the current using the math function in scope
 C1/330*1000
 ```
 
-{{< image src="P3-4-b-2.avif" caption="P3-4-b-2" width=600px >}}
+{{< image src="P3-4-b-2.avif" caption="P3-4-b-2" width=800px >}}
 
 and the $IV$ Curve
 
-{{< image src="P3-4-b-3.avif" caption="P3-4-b-3" width=600px >}}
+{{< image src="P3-4-b-3.avif" caption="P3-4-b-3" width=800px >}}
 
 with this MATLAB Code,
 
@@ -432,7 +432,7 @@ grid on;
 
 we got
 
-{{< image src="P2-4-c-2.svg" caption="P2-4-c-2" width=600px >}}
+{{< image src="P2-4-c-2.svg" caption="P2-4-c-2" width=700px >}}
 
 ### Discussion
 
@@ -481,7 +481,7 @@ We can see they are very different.
 
 ### Analysis
 
-{{< image src="P4-2-a.avif" caption="P4-2-a" width=600px >}}
+{{< image src="P4-2-a.avif" caption="P4-2-a" width=500px >}}
 
 To make our life easier, I rewrite some equation in $\LaTeX$.
 
@@ -551,7 +551,7 @@ Thus, $\begin{bmatrix} V_B \\ V_C \end{bmatrix} =$ $\begin{bmatrix}2.5 \\ 1.25 \
 
 ### Simulation
 
-{{< image src="P4-3-a.avif" caption="P4-3-a" width=600px >}}
+{{< image src="P4-3-a.avif" caption="P4-3-a" width=800px >}}
 
 ### Measurement
 
@@ -578,11 +578,11 @@ Our Analysis matches the Simulation. The Experimental data has less than $2.5\%$
 
 ### Building Block
 
-{{< image src="P5-3-a.avif" caption="P5-3-a" width=600px >}}
+{{< image src="P5-3-a.avif" caption="P5-3-a" width=800px >}}
 
 ### Analysis
 
-{{< image src="P5-2-a.avif" caption="P5-2-a" width=600px >}}
+{{< image src="P5-2-a.avif" caption="P5-2-a" width=500px >}}
 
 To make our life easier, I rewrite some equation in $\LaTeX$.
 
@@ -636,7 +636,7 @@ $$
 
 ### Simulation
 
-{{< image src="P5-3-a.avif" caption="P5-3-a" width=600px >}}
+{{< image src="P5-3-a.avif" caption="P5-3-a" width=800px >}}
 
 ### Measurement
 
@@ -658,7 +658,7 @@ Our Analysis matches the Simulation. The Experimental data has less than $1.2\%$
 
 ### Building Block
 
-{{< image src="P6-1-a.avif" caption="P6-1-a" width=600px >}}
+{{< image src="P6-1-a.avif" caption="P6-1-a" width=563px >}}
 
 ### Analysis
 A non-inverted comparator has a transfer function of
@@ -687,9 +687,9 @@ Our supply voltage are $5V$ and $-5V$, and the input is a SINE wave with amplitu
 
 ### Simulation
 
-{{< image src="P6-3-b.avif" caption="P6-3-b" width=600px >}}
+{{< image src="P6-3-b.avif" caption="P6-3-b" width=563px >}}
 
-{{< image src="P6-3-a.avif" caption="P6-3-a" width=600px >}}
+{{< image src="P6-3-a.avif" caption="P6-3-a" width=800px >}}
 
 ### Measurement
 
@@ -711,7 +711,7 @@ This proves our concept of an op amp comparator.
 
 ### Analysis
 
-{{< image src="P8-2-a.avif" caption="P8-2-a" width=600px >}}
+{{< image src="P8-2-a.avif" caption="P8-2-a" width=581px >}}
 
 Summing amplifier circuit has a transfer function like
 
@@ -734,7 +734,7 @@ We just used two SINE waves with different frequencies ($500 \; \text{Hz}$ and $
 
 {{< image src="P8-3-a.avif" caption="P8-3-a" width=600px >}}
 
-{{< image src="P5-3-b.avif" caption="P5-3-b" width=600px >}}
+{{< image src="P5-3-b.avif" caption="P5-3-b" width=800px >}}
 
 ### Measurement
 
@@ -748,11 +748,11 @@ We have  $V_s + = 5V$ and $V_s - = -5V$
 
 We used wave generator to create to SINE waves of $500 \; \text{Hz}$ and $1K \; \text{Hz}$
 
-{{< image src="P8-4-b.avif" caption="P8-4-b" width=600px >}}
+{{< image src="P8-4-b.avif" caption="P8-4-b" width=800px >}}
 
 And we checked the output wave using scope channel 1+
 
-{{< image src="P8-4-c.avif" caption="P8-4-c" width=600px >}}
+{{< image src="P8-4-c.avif" caption="P8-4-c" width=800px >}}
 
 ### Discussion
 
@@ -770,7 +770,7 @@ This proved our concept of summer amp which is a mathematical op-amp.
 
 ### Analysis
 
-{{< image src="P8-2-a.avif" caption="P8-2-a" width=600px >}}
+{{< image src="P8-2-a.avif" caption="P8-2-a" width=581px >}}
 
 Summing amplifier circuit has a transfer function like
 
@@ -793,7 +793,7 @@ We just used to SINE wave with different frequency ($500 \; \text{Hz}$ and $1K \
 
 {{< image src="P8-3-a.avif" caption="P8-3-a" width=600px >}}
 
-{{< image src="P5-3-b.avif" caption="P5-3-b" width=600px >}}
+{{< image src="P5-3-b.avif" caption="P5-3-b" width=800px >}}
 
 ### Measurement
 
@@ -807,11 +807,11 @@ We supply $V_s + = 5V$ and $V_s - = -5V$
 
 And use wave generator to create to SINE wave of $500 \; \text{Hz}$ and $1K \; \text{Hz}$
 
-{{< image src="P8-4-b.avif" caption="P8-4-b" width=600px >}}
+{{< image src="P8-4-b.avif" caption="P8-4-b" width=800px >}}
 
 And we checked the output wave using scope channel 1+
 
-{{< image src="P8-4-c.avif" caption="P8-4-c" width=600px >}}
+{{< image src="P8-4-c.avif" caption="P8-4-c" width=800px >}}
 
 ### Discussion
 

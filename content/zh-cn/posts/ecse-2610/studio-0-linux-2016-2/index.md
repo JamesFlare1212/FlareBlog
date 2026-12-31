@@ -75,11 +75,11 @@ echo "deb http://security.ubuntu.com/ubuntu focal-security main universe" > /etc
 
 或者使用软件和更新来添加这个源
 
-{{< image src="apt-1-view.avif" caption="软件与更新 - 其他软件" width=640px >}}
+{{< image src="apt-1-view.avif" caption="软件与更新 - 其他软件" width=800px >}}
 
 点击 `Add`，并输入 `deb http://security.ubuntu.com/ubuntu focal-security main universe`。
 
-{{< image src="apt-2-add-source.avif" caption="软件与更新 - 其他软件" width=640px >}}
+{{< image src="apt-2-add-source.avif" caption="软件与更新 - 其他软件" width=800px >}}
 
 然后，更新索引和安装依赖项
 
@@ -159,19 +159,19 @@ chmod +x xsetup
 >
 > 你可以不使用 `sudo` 执行，但是安装文件夹不能是 `/opt/Xilinx`，因为普通用户没有写入权限。我们稍后会解决这个问题。
 
-{{< image src="xsetup-1-intro.avif" caption="Vivado 2016.2 安装程序 - 欢迎界面" width=640px >}}
+{{< image src="xsetup-1-intro.avif" caption="Vivado 2016.2 安装程序 - 欢迎界面" width=760px >}}
 
 点击 `Continue` 继续跳过新版本提示，然后进入欢迎界面，查看支持的操作系统信息。
 
-{{< image src="xsetup-2-welcome.avif" caption="Vivado 2016.2 安装程序 - 欢迎界面" width=640px >}}
+{{< image src="xsetup-2-welcome.avif" caption="Vivado 2016.2 安装程序 - 欢迎界面" width=760px >}}
 
 Ubuntu 24.04.1 不在列表中，但没关系。点击 `Next`。
 
-{{< image src="xsetup-3-agree.avif" caption="Vivado 2016.2 安装程序 - 接受许可协议" width=640px >}}
+{{< image src="xsetup-3-agree.avif" caption="Vivado 2016.2 安装程序 - 接受许可协议" width=760px >}}
 
 通过勾选复选框同意所有条款，然后点击 `Next`。
 
-{{< image src="xsetup-4-edition.avif" caption="Vivado 2016.2 安装程序 - 选择要安装的版本" width=640px >}}
+{{< image src="xsetup-4-edition.avif" caption="Vivado 2016.2 安装程序 - 选择要安装的版本" width=760px >}}
 
 Vivado HL 现在处于免费许可下。所以，只需选择 `Vivado HL WebPACK`。然后点击 `Next`。
 
@@ -181,37 +181,37 @@ Vivado HL 现在处于免费许可下。所以，只需选择 `Vivado HL WebPACK
 >
 > [**Xilinx / AMD 下载**](https://china.xilinx.com/support/download.html/content/xilinx/zh/downloadNav/vivado-design-tools/archive.html)
 
-{{< image src="xsetup-5-parts.avif" caption="Vivado 2016.2 安装程序 - Vivado HL WebPACK" width=640px >}}
+{{< image src="xsetup-5-parts.avif" caption="Vivado 2016.2 安装程序 - Vivado HL WebPACK" width=760px >}}
 
 选择你需要的项目部分。ECSE 2610 使用 [Basys 3 Artix-7 FPGA 培训板](https://digilent.com/shop/basys-3-artix-7-fpga-trainer-board-recommended-for-introductory-users/)，所以我只选择了 Artix-7。然后点击 `Next`。
 
-{{< image src="xsetup-6-path.avif" caption="Vivado 2016.2 安装程序 - 选择目标目录" width=640px >}}
+{{< image src="xsetup-6-path.avif" caption="Vivado 2016.2 安装程序 - 选择目标目录" width=760px >}}
 
 我们需要选择一个安装 Vivado 2016.2 的路径， `/opt/Xilinx` 显示红色是因为普通用户没有写入权限。你可以将其更改为你的用户主目录。我将使用 `/home/james/Xilinx`，其中 `james` 是我的用户名。
 
-{{< image src="xsetup-7-create-path.avif" caption="Vivado 2016.2 安装程序 - 创建目标路径" width=640px >}}
+{{< image src="xsetup-7-create-path.avif" caption="Vivado 2016.2 安装程序 - 创建目标路径" width=760px >}}
 
 根据提示创建路径。然后点击 `Next`。
 
-{{< image src="xsetup-8-summary.avif" caption="Vivado 2016.2 安装程序 - 安装概要" width=640px >}}
+{{< image src="xsetup-8-summary.avif" caption="Vivado 2016.2 安装程序 - 安装概要" width=760px >}}
 
 检查安装概要并点击 `Next`。
 
-{{< image src="xsetup-9-installing.avif" caption="Vivado 2016.2 安装程序 - 安装进度" width=640px >}}
+{{< image src="xsetup-9-installing.avif" caption="Vivado 2016.2 安装程序 - 安装进度" width=760px >}}
 
 安装过程将开始。有时会提示访问远程资源失败，这是由于 Xilinx 转向 AMD 导致的重定向问题。点击 `OK` 忽略警告。
 
-{{< image src="xsetup-10-error-website.avif" caption="Vivado 2016.2 安装程序 - 安装进度" width=640px >}}
+{{< image src="xsetup-10-error-website.avif" caption="Vivado 2016.2 安装程序 - 安装进度" width=760px >}}
 
 然后安装完成。
 
-{{< image src="xsetup-11-complete.avif" caption="Vivado 2016.2 安装程序 - 完成界面" width=640px >}}
+{{< image src="xsetup-11-complete.avif" caption="Vivado 2016.2 安装程序 - 完成界面" width=760px >}}
 
 ## 检查
 
 你可以通过桌面快捷方式打开 Vivado 2016.2。
 
-{{< image src="vivado-1-welcome.avif" caption="Vivado 2016.2 - 主页" width=640px >}}
+{{< image src="vivado-1-welcome.avif" caption="Vivado 2016.2 - 主页" width=800px >}}
 
 ## 卸载
 

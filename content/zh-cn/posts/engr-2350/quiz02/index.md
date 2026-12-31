@@ -80,7 +80,7 @@ $$
 
 > 请回答以下关于 GPIO 功能和使用的问题，并考虑提供的电路图。
 >
-> {{< image src="q2-gpio.avif" width="480px" caption="Q2 Basic GPIO Pin Out" >}}
+> {{< image src="q2-gpio.avif" width="560px" caption="Q2 Basic GPIO Pin Out" >}}
 
 ## Q2.1
 

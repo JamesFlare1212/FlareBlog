@@ -109,7 +109,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 白虎志
 
-{{< image src="whiteTigerCode.avif" width="450px" caption="白虎志" >}}
+{{< image src="whiteTigerCode.avif" width="560px" caption="白虎志" >}}
 
 作者：洛心 QQ：1770285408
 
@@ -141,7 +141,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 狡兽录
 
-{{< image src="dogCheetaCode.avif" width="450px" caption="狡兽录" >}}
+{{< image src="dogCheetaCode.avif" width="560px" caption="狡兽录" >}}
 
 作者：洛心 QQ：1770285408
 
@@ -173,7 +173,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 穷奇录
 
-{{< image src="cowDogCode.avif" width="450px" caption="穷奇录" >}}
+{{< image src="cowDogCode.avif" width="560px" caption="穷奇录" >}}
 
 作者：玲 QQ：1298638795
 
@@ -245,7 +245,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 立体主义
 
-{{< image src="dimationCode.avif" width="450px" caption="立体主义" >}}
+{{< image src="dimationCode.avif" width="560px" caption="立体主义" >}}
 
 作者：Winfrid
 
@@ -267,7 +267,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 嘻哈风
 
-{{< image src="haContrastCode.avif" width="450px" caption="嘻哈风" >}}
+{{< image src="haContrastCode.avif" width="560px" caption="嘻哈风" >}}
 
 作者：夜雨咯（QQ 969943491）
 
@@ -339,7 +339,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 彩墨法
 
-{{< image src="colourInkCode.avif" width="450px" caption="彩墨法" >}}
+{{< image src="colourInkCode.avif" width="560px" caption="彩墨法" >}}
 
 作者： 云舒白
 
@@ -375,7 +375,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 繁浮法
 
-{{< image src="floatEtcherCode.avif" width="450px" caption="繁浮法" >}}
+{{< image src="floatEtcherCode.avif" width="560px" caption="繁浮法" >}}
 
 作者： 怪陆离辛
 
@@ -449,7 +449,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 跑团法
 
-{{< image src="japanPastelCode.avif" width="450px" caption="跑团法" >}}
+{{< image src="japanPastelCode.avif" width="560px" caption="跑团法" >}}
 
 作者：麦子哒（QQ1355563745）
 
@@ -469,7 +469,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 太空兔
 
-{{< image src="spaceRabbitCode.avif" width="450px" caption="太空兔" >}}
+{{< image src="spaceRabbitCode.avif" width="560px" caption="太空兔" >}}
 
 作者：可妮的树 （QQ：273014690）
 
@@ -509,7 +509,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 断墨残楮
 
-{{< image src="borkenInkCode.avif" width="450px" caption="断墨残楮" >}}
+{{< image src="borkenInkCode.avif" width="560px" caption="断墨残楮" >}}
 
 作者：Soller（QQ3083598843）
 
@@ -548,7 +548,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 像素法
 
-{{< image src="pixelCode.avif" width="450px" caption="像素法" >}}
+{{< image src="pixelCode.avif" width="560px" caption="像素法" >}}
 
 作者：东方（QQ904554409）
 
@@ -588,19 +588,19 @@ This Post is Rewrited from 《元素法典》.
 
 ### 世界文化
 
-{{< image src="mixCultureCode.avif" width="250px" caption="世界文化" >}}
+{{< image src="mixCultureCode.avif" width="450px" caption="世界文化" >}}
 
-{{< image src="mixCultureCodeB.avif" width="250px" caption="世界文化 2" >}}
+{{< image src="mixCultureCodeB.avif" width="450px" caption="世界文化 2" >}}
 
-{{< image src="mixCultureCodeC.avif" width="250px" caption="世界文化 3" >}}
+{{< image src="mixCultureCodeC.avif" width="450px" caption="世界文化 3" >}}
 
-{{< image src="mixCultureCodeD.avif" width="250px" caption="世界文化 4" >}}
+{{< image src="mixCultureCodeD.avif" width="450px" caption="世界文化 4" >}}
 
-{{< image src="mixCultureCodeE.avif" width="250px" caption="世界文化 5" >}}
+{{< image src="mixCultureCodeE.avif" width="450px" caption="世界文化 5" >}}
 
-{{< image src="mixCultureCodeF.avif" width="250px" caption="世界文化 6" >}}
+{{< image src="mixCultureCodeF.avif" width="450px" caption="世界文化 6" >}}
 
-{{< image src="mixCultureCodeG.avif" width="250px" caption="世界文化 7" >}}
+{{< image src="mixCultureCodeG.avif" width="350px" caption="世界文化 7" >}}
 
 作者：白烛未央
 
@@ -658,7 +658,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 机魂法
 
-{{< image src="roboSoulCode.avif" width="450px" caption="机魂法" >}}
+{{< image src="roboSoulCode.avif" width="560px" caption="机魂法" >}}
 
 作者：溺水之幸 qq1638434669
 
@@ -678,7 +678,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 失落之海 8
 
-{{< image src="colourfulPirateShipCode.avif" width="450px" caption="失落之海 8" >}}
+{{< image src="colourfulPirateShipCode.avif" width="560px" caption="失落之海 8" >}}
 
 作者：麦子哒（QQ1355563745）
 
@@ -700,7 +700,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 深海巨物恐惧症
 
-{{< image src="deepMarineMasterCode.avif" width="450px" caption="深海巨物恐惧症" >}}
+{{< image src="deepMarineMasterCode.avif" width="560px" caption="深海巨物恐惧症" >}}
 
 作者：易者（QQ:1608090027）
 
@@ -742,7 +742,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 灵铠法
 
-{{< image src="knightArmorCode.avif" width="450px" caption="灵铠法" >}}
+{{< image src="knightArmorCode.avif" width="560px" caption="灵铠法" >}}
 
 作者：Gloaming（QQ2762215011）
 
@@ -762,7 +762,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 星战法 2.0
 
-{{< image src="starWarshipCodeModB.avif" width="450px" caption="星战法 2.0" >}}
+{{< image src="starWarshipCodeModB.avif" width="560px" caption="星战法 2.0" >}}
 
 作者：wcx（QQ2867371170）
 
@@ -782,7 +782,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 巨星法
 
-{{< image src="giantMoonCode.avif" width="450px" caption="巨星法" >}}
+{{< image src="giantMoonCode.avif" width="560px" caption="巨星法" >}}
 
 作者：Phoebe（QQ 3101516445）
 
@@ -802,7 +802,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 黑洞法
 
-{{< image src="blackHoleCode.avif" width="450px" caption="黑洞法" >}}
+{{< image src="blackHoleCode.avif" width="560px" caption="黑洞法" >}}
 
 作者：半生为夏甗麦至冬（QQ 167894905）
 
@@ -866,7 +866,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 积木法
 
-{{< image src="legoCode.avif" width="450px" caption="积木法" >}}
+{{< image src="legoCode.avif" width="560px" caption="积木法" >}}
 
 作者：白烛未央
 
@@ -884,7 +884,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 美术场景法
 
-{{< image src="artLandscapeCode.avif" width="450px" caption="美术场景法" >}}
+{{< image src="artLandscapeCode.avif" width="560px" caption="美术场景法" >}}
 
 作者：麦子哒
 
@@ -904,7 +904,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 水镜法
 
-{{< image src="waterLineCode.avif" width="450px" caption="水镜法" >}}
+{{< image src="waterLineCode.avif" width="560px" caption="水镜法" >}}
 
 作者：Phoebe（QQ 3101516445）
 
@@ -924,7 +924,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 天堂台阶
 
-{{< image src="heavenStepsCode.avif" width="450px" caption="天堂台阶" >}}
+{{< image src="heavenStepsCode.avif" width="560px" caption="天堂台阶" >}}
 
 作者：Phoebe（QQ 3101516445）
 
@@ -948,7 +948,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 中国龙
 
-{{< image src="chineseDargonCode.avif" width="450px" caption="中国龙" >}}
+{{< image src="chineseDargonCode.avif" width="560px" caption="中国龙" >}}
 
 作者：铸币马猴烧酒卡莎（QQ：2633743535）
 
@@ -990,7 +990,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### red | ψ 恶魔·深渊
 
-{{< image src="deepDemonCode.avif" width="450px" caption="red | ψ 恶魔·深渊" >}}
+{{< image src="deepDemonCode.avif" width="560px" caption="red | ψ 恶魔·深渊" >}}
 
 作者：困困眠眠不想睡 qq：415047784 b站uid：574020
 
@@ -1019,7 +1019,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 彩漆法
 
-{{< image src="colourPaintCode.avif" width="450px" caption="彩漆法" >}}
+{{< image src="colourPaintCode.avif" width="560px" caption="彩漆法" >}}
 
 作者：Pumpkinhn （1013239829）
 
@@ -1089,7 +1089,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 小小弥赛亚
 
-{{< image src="messiahCode.avif" width="450px" caption="小小弥赛亚" >}}
+{{< image src="messiahCode.avif" width="560px" caption="小小弥赛亚" >}}
 
 作者：匿名
 
@@ -1124,7 +1124,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 黄金叶
 
-{{< image src="goldLeavesCode.avif" width="450px" caption="黄金叶" >}}
+{{< image src="goldLeavesCode.avif" width="560px" caption="黄金叶" >}}
 
 作者：千秋九 （QQ1123820886）
 
@@ -1170,7 +1170,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 桃法
 
-{{< image src="peachCode.avif" width="450px" caption="桃法" >}}
+{{< image src="peachCode.avif" width="560px" caption="桃法" >}}
 
 作者：夜光噂々子
 
@@ -1188,7 +1188,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 春之貓
 
-{{< image src="springCatCode.avif" width="450px" caption="春之貓" >}}
+{{< image src="springCatCode.avif" width="560px" caption="春之貓" >}}
 
 作者：琥珀青葉
 
@@ -1231,7 +1231,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 夏夜之狐
 
-{{< image src="nightFoxCode.avif" width="450px" caption="夏夜之狐" >}}
+{{< image src="nightFoxCode.avif" width="560px" caption="夏夜之狐" >}}
 
 作者：琥珀青葉
 
@@ -1270,7 +1270,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 描背法
 
-{{< image src="backSketchCode.avif" width="450px" caption="描背法" >}}
+{{< image src="backSketchCode.avif" width="560px" caption="描背法" >}}
 
 作者：谈秋Nineteen（QQ442968180）
 
@@ -1313,7 +1313,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 群像法 Lite
 
-{{< image src="groupCodeLite.avif" width="450px" caption="群像法 Lite" >}}
+{{< image src="groupCodeLite.avif" width="560px" caption="群像法 Lite" >}}
 
 作者：广夏沫 + 匿名
 
@@ -1339,7 +1339,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 瑞雪兆丰年
 
-{{< image src="snowNewYearCode.avif" width="450px" caption="瑞雪兆丰年" >}}
+{{< image src="snowNewYearCode.avif" width="560px" caption="瑞雪兆丰年" >}}
 
 作者：某驾校校长
 
@@ -1379,7 +1379,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 圣宫法
 
-{{< image src="holyPalaceCode.avif" width="450px" caption="圣宫法" >}}
+{{< image src="holyPalaceCode.avif" width="560px" caption="圣宫法" >}}
 
 作者： 麦子哒（QQ1355563745）
 
@@ -1419,7 +1419,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 人偶法
 
-{{< image src="dollCode.avif" width="450px" caption="人偶法" >}}
+{{< image src="dollCode.avif" width="560px" caption="人偶法" >}}
 
 作者：FY（QQ1586824978 ）
 
@@ -1439,7 +1439,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 原法典 圣经篇
 
-{{< image src="bibleCode.avif" width="450px" caption="原法典 圣经篇" >}}
+{{< image src="bibleCode.avif" width="560px" caption="原法典 圣经篇" >}}
 
 作者：药隐
 
@@ -1459,7 +1459,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 怨念芷
 
-{{< image src="resentmentCode.avif" width="450px" caption="怨念芷" >}}
+{{< image src="resentmentCode.avif" width="560px" caption="怨念芷" >}}
 
 作者：匿名
 
@@ -1479,7 +1479,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 蜂女术
 
-{{< image src="beeGirlCode.avif" width="450px" caption="蜂女术" >}}
+{{< image src="beeGirlCode.avif" width="560px" caption="蜂女术" >}}
 
 作者：你这样就慢了（QQ 471792838）
 
@@ -1499,7 +1499,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 触手法
 
-{{< image src="tentacleCode.avif" width="450px" caption="触手法" >}}
+{{< image src="tentacleCode.avif" width="560px" caption="触手法" >}}
 
 作者：幻想紫鲤鱼 （QQ1251966608）
 
@@ -1525,7 +1525,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 大威天龙
 
-{{< image src="dargonMagicCode.avif" width="450px" caption="大威天龙" >}}
+{{< image src="dargonMagicCode.avif" width="560px" caption="大威天龙" >}}
 
 作者：良知已泯
 
@@ -1561,7 +1561,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 寂雨
 
-{{< image src="lonelyStreetCode.avif" width="450px" caption="寂雨" >}}
+{{< image src="lonelyStreetCode.avif" width="560px" caption="寂雨" >}}
 
 作者：白烛未央
 
@@ -1585,7 +1585,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 彷徨
 
-{{< image src="hesitatingCode.avif" width="450px" caption="彷徨" >}}
+{{< image src="hesitatingCode.avif" width="560px" caption="彷徨" >}}
 
 作者：第一猎人的学徒（qq：1469955736）
 
@@ -1607,7 +1607,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 星际穿越
 
-{{< image src="interstellarCode.avif" width="450px" caption="星际穿越" >}}
+{{< image src="interstellarCode.avif" width="560px" caption="星际穿越" >}}
 
 作者：第一猎人的学徒  （QQ:1469955736）
 
@@ -1627,7 +1627,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 龙女幻想
 
-{{< image src="dargonGirlImagineCode.avif" width="450px" caption="龙女幻想" >}}
+{{< image src="dargonGirlImagineCode.avif" width="560px" caption="龙女幻想" >}}
 
 作者：一阶咏唱者 (QQ156119153)
 
@@ -1650,7 +1650,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 国风少女
 
-{{< image src="chinesePaintingGirlCode.avif" width="450px" caption="国风少女" >}}
+{{< image src="chinesePaintingGirlCode.avif" width="560px" caption="国风少女" >}}
 
 作者：匿名
 
@@ -1670,7 +1670,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 樱乐会
 
-{{< image src="carryLiveCode.avif" width="450px" caption="樱乐会" >}}
+{{< image src="carryLiveCode.avif" width="560px" caption="樱乐会" >}}
 
 作者：某驾校校长
 

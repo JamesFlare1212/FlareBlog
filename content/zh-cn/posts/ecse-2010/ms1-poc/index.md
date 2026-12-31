@@ -52,7 +52,7 @@ repost:
 
 ### 电路图
 
-{{< image src="figure-1-1.png" caption="图 1.1 - 电路图" width=600px >}}
+{{< image src="figure-1-1.png" caption="图 1.1 - 电路图" width=720px >}}
 
 ### 描述
 
@@ -120,7 +120,7 @@ $$
 
 使用以下配置运行 LTSpice
 
-{{< image src="figure-1-1.png" caption="图 1.2 - 仿真" width=600px >}}
+{{< image src="figure-1-1.png" caption="图 1.2 - 仿真" width=720px >}}
 
 我们得到以下结果
 
@@ -148,11 +148,11 @@ I(V1):   -0.01   device_current
 
 然后测量得到 $V_{ref} = 6.066 \text{ V}$
 
-{{< image src="figure-1-4.avif" caption="图 1.5 - 实验" width=600px >}}
+{{< image src="figure-1-4.avif" caption="图 1.5 - 实验" width=480px >}}
 
 以及 $V_{in} = 7.967 \text{ V}$
 
-{{< image src="figure-1-5.avif" caption="图 1.6 - 实验" width=600px >}}
+{{< image src="figure-1-5.avif" caption="图 1.6 - 实验" width=480px >}}
 
 ### 讨论
 
@@ -186,7 +186,7 @@ I(V1):   -0.01   device_current
 
 ### 电路图
 
-{{< image src="figure-2-1.png" caption="图 2.1 - 电路图" width=600px >}}
+{{< image src="figure-2-1.png" caption="图 2.1 - 电路图" width=720px >}}
 
 ### 描述
 
@@ -249,7 +249,7 @@ $$
 
 ### 仿真
 
-{{< image src="figure-2-1.png" caption="图 2.1 - 仿真" width=600px >}}
+{{< image src="figure-2-1.png" caption="图 2.1 - 仿真" width=720px >}}
 
 ```text
          --- Operating Point ---
@@ -281,7 +281,7 @@ Ix(u1:5):     -1.02757e-11       subckt_current
 
 然后测量得到 $V_{out} = 11.454 \text{ V}$
 
-{{< image src="figure-2-3.avif" caption="图 2.4 - 实验" width=600px >}}
+{{< image src="figure-2-3.avif" caption="图 2.4 - 实验" width=480px >}}
 
 ### 讨论
 

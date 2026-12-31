@@ -128,7 +128,7 @@ $$
 
 ### 模拟
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%201%20-%20Simulation.avif" caption="概念验证 - Omega 实验室 01 - 1 - 模拟结果" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%201%20-%20Simulation.avif" alt="概念验证 - Omega 实验室 01 - 1 - 模拟结果" caption="概念验证 - Omega 实验室 01 - 1 - 模拟结果" width=600px >}}
 
 ```text
        --- Operating Point ---
@@ -145,19 +145,19 @@ I(V1):     -0.000243902     device_current
 
 ### 测量
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%201%20-%20Measurement.avif" caption="概念验证 - Omega 实验室 01 - 1 - 测量结果" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%201%20-%20Measurement.avif" alt="概念验证 - Omega 实验室 01 - 1 - 测量结果" caption="概念验证 - Omega 实验室 01 - 1 - 测量结果" width=600px >}}
 
 $V(R1) = 2.4963V$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%201%20-%20Measurement%20-%201.avif" caption="概念验证 - Omega 实验室 01 - 1 - 测量结果 - 1" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%201%20-%20Measurement%20-%201.avif" alt="概念验证 - Omega 实验室 01 - 1 - 测量结果 - 1" caption="概念验证 - Omega 实验室 01 - 1 - 测量结果 - 1" width=800px >}}
 
 $V(R2) = V(R3) = 166.5mV$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%201%20-%20Measurement%20-%202.avif" caption="概念验证 - Omega 实验室 01 - 1 - 测量结果 - 2" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%201%20-%20Measurement%20-%202.avif" alt="概念验证 - Omega 实验室 01 - 1 - 测量结果 - 2" caption="概念验证 - Omega 实验室 01 - 1 - 测量结果 - 2" width=800px >}}
 
 $V(R4) = 2.4616V$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%201%20-%20Measurement%20-%203.avif" caption="概念验证 - Omega 实验室 01 - 1 - 测量结果 - 3" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%201%20-%20Measurement%20-%203.avif" alt="概念验证 - Omega 实验室 01 - 1 - 测量结果 - 3" caption="概念验证 - Omega 实验室 01 - 1 - 测量结果 - 3" width=800px >}}
 
 ### 讨论
 
@@ -335,7 +335,7 @@ $$
 
 ### 电路图示
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Schematic.avif" caption="概念验证 - Omega 实验室 01 - 2 - 图纸" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Schematic.avif" alt="概念验证 - Omega 实验室 01 - 2 - 图纸" caption="概念验证 - Omega 实验室 01 - 2 - 图纸" width=600px >}}
 
 ### 描述
 
@@ -359,7 +359,7 @@ $$
 
 ### 模拟
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Simulation.avif" caption="概念验证 - Omega 实验室 01 - 2 - 模拟结果" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Simulation.avif" alt="概念验证 - Omega 实验室 01 - 2 - 模拟结果" caption="概念验证 - Omega 实验室 01 - 2 - 模拟结果" width=600px >}}
 
 ```text
        --- Operating Point ---
@@ -373,15 +373,15 @@ I(V1):     -0.00025     device_current
 
 ### 测量
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement.avif" caption="概念验证 - Omega 实验室 01 - 2 - 测量结果" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement.avif" alt="概念验证 - Omega 实验室 01 - 2 - 测量结果" caption="概念验证 - Omega 实验室 01 - 2 - 测量结果" width=600px >}}
 
 $V(R1) = 2.5539V$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement%20-%201.avif" caption="概念验证 - Omega 实验室 01 - 2 - 测量结果 - 1" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement%20-%201.avif" alt="概念验证 - Omega 实验室 01 - 2 - 测量结果 - 1" caption="概念验证 - Omega 实验室 01 - 2 - 测量结果 - 1" width=800px >}}
 
 $V(R2) = 2.5204V$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement%20-%202.avif" caption="概念验证 - Omega 实验室 01 - 2 - 测量结果 - 2" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement%20-%202.avif" alt="概念验证 - Omega 实验室 01 - 2 - 测量结果 - 2" caption="概念验证 - Omega 实验室 01 - 2 - 测量结果 - 2" width=800px >}}
 
 ### 讨论
 
@@ -436,7 +436,7 @@ $$
 
 ### 电路图示
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Schematic.avif" caption="概念验证 - Omega 实验室 01 - 2 - 图纸" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Schematic.avif" alt="概念验证 - Omega 实验室 01 - 2 - 图纸" caption="概念验证 - Omega 实验室 01 - 2 - 图纸" width=600px >}}
 
 ### 描述
 
@@ -488,7 +488,7 @@ $$
 
 ### 模拟
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Simulation.avif" caption="概念验证 - Omega 实验室 01 - 2 - 模拟结果" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Simulation.avif" alt="概念验证 - Omega 实验室 01 - 2 - 模拟结果" caption="概念验证 - Omega 实验室 01 - 2 - 模拟结果" width=600px >}}
 
 ```text
        --- Operating Point ---
@@ -502,15 +502,15 @@ I(V1):     -0.00025     device_current
 
 ### 测量
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement.avif" caption="概念验证 - Omega 实验室 01 - 2 - 测量结果" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement.avif" alt="概念验证 - Omega 实验室 01 - 2 - 测量结果" caption="概念验证 - Omega 实验室 01 - 2 - 测量结果" width=600px >}}
 
 $V(R1) = 2.5539V$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement%20-%201.avif" caption="概念验证 - Omega 实验室 01 - 2 - 测量结果 - 1" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement%20-%201.avif" alt="概念验证 - Omega 实验室 01 - 2 - 测量结果 - 1" caption="概念验证 - Omega 实验室 01 - 2 - 测量结果 - 1" width=800px >}}
 
 $V(R2) = 2.5204V$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement%20-%202.avif" caption="概念验证 - Omega 实验室 01 - 2 - 测量结果 - 2" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%202%20-%20Measurement%20-%202.avif" alt="概念验证 - Omega 实验室 01 - 2 - 测量结果 - 2" caption="概念验证 - Omega 实验室 01 - 2 - 测量结果 - 2" width=800px >}}
 
 ### 讨论
 
@@ -564,7 +564,7 @@ $R1$ 和 $R2$ 非常接近，可以认为 $R1 \approx R2$。考虑到电阻的�
 
 ### 电路图示
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Schematic.avif" caption="概念验证 - Omega 实验室 01 - 4 - 图纸" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Schematic.avif" alt="概念验证 - Omega 实验室 01 - 4 - 图纸" caption="概念验证 - Omega 实验室 01 - 4 - 图纸" width=600px >}}
 
 ### 描述
 
@@ -644,7 +644,7 @@ $$
 
 ### 模拟
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Simulation.avif" caption="概念验证 - Omega 实验室 01 - 4 - 模拟结果" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Simulation.avif" alt="概念验证 - Omega 实验室 01 - 4 - 模拟结果" caption="概念验证 - Omega 实验室 01 - 4 - 模拟结果" width=600px >}}
 
 ```text
        --- Operating Point ---
@@ -657,11 +657,11 @@ I(V1):     -0.001     device_current
 
 ### 测量
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Measurement.avif" caption="概念验证 - Omega 实验室 01 - 4 - 测量结果" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Measurement.avif" alt="概念验证 - Omega 实验室 01 - 4 - 测量结果" caption="概念验证 - Omega 实验室 01 - 4 - 测量结果" width=600px >}}
 
 $V(R1)=V(R2)=5.0305V$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Measurement%20-%201.avif" caption="概念验证 - Omega 实验室 01 - 4 - 测量结果 - 1" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Measurement%20-%201.avif" alt="概念验证 - Omega 实验室 01 - 4 - 测量结果 - 1" caption="概念验证 - Omega 实验室 01 - 4 - 测量结果 - 1" width=800px >}}
 
 ### 讨论
 
@@ -779,7 +779,7 @@ $0.0005305 \approx 0.0005$，误差仅为 $0.6\%$（即使去除背景噪声后�
 
 ### 电路图示
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Schematic.avif" caption="概念验证 - Omega 实验室 01 - 4 - 图纸" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Schematic.avif" alt="概念验证 - Omega 实验室 01 - 4 - 图纸" caption="概念验证 - Omega 实验室 01 - 4 - 图纸" width=600px >}}
 
 ### 描述
 
@@ -910,7 +910,7 @@ $$
 
 ### 模拟
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Simulation.avif" caption="概念验证 - Omega 实验室 01 - 4 - 模拟结果" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Simulation.avif" alt="概念验证 - Omega 实验室 01 - 4 - 模拟结果" caption="概念验证 - Omega 实验室 01 - 4 - 模拟结果" width=600px >}}
 
 ```text
        --- Operating Point ---
@@ -923,11 +923,11 @@ I(V1):     -0.001     device_current
 
 ### 测量
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Measurement.avif" caption="概念验证 - Omega 实验室 01 - 4 - 测量结果" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Measurement.avif" alt="概念验证 - Omega 实验室 01 - 4 - 测量结果" caption="概念验证 - Omega 实验室 01 - 4 - 测量结果" width=600px >}}
 
 $V(R1)=V(R2)=5.0305V$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Measurement%20-%201.avif" caption="概念验证 - Omega 实验室 01 - 4 - 测量结果 - 1" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%204%20-%20Measurement%20-%201.avif" alt="概念验证 - Omega 实验室 01 - 4 - 测量结果 - 1" caption="概念验证 - Omega 实验室 01 - 4 - 测量结果 - 1" width=800px >}}
 
 ### 讨论
 
@@ -1019,7 +1019,7 @@ $$
 
 ### 电路图示
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Schematic.avif" caption="概念验证 - Omega 实验室 01 - 6 - 图纸" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Schematic.avif" alt="概念验证 - Omega 实验室 01 - 6 - 图纸" caption="概念验证 - Omega 实验室 01 - 6 - 图纸" width=800px >}}
 
 ### 描述
 
@@ -1070,25 +1070,25 @@ $$
 
 ### 模拟
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Simulation.avif" caption="概念验证 - Omega 实验室 01 - 6 - 模拟结果" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Simulation.avif" alt="概念验证 - Omega 实验室 01 - 6 - 模拟结果" caption="概念验证 - Omega 实验室 01 - 6 - 模拟结果" width=800px >}}
 
 我们得到了一个曲线，显示了温度在 $T = 0 \degree C$ 到 $T = 40 \degree C$ 范围内的关系。
 
 对于 $T = 29.12 \degree C$，电压应为 $4.465V$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Simulation%20-%201.avif" caption="概念验证 - Omega 实验室 01 - 6 - 模拟结果 - 1" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Simulation%20-%201.avif" alt="概念验证 - Omega 实验室 01 - 6 - 模拟结果 - 1" caption="概念验证 - Omega 实验室 01 - 6 - 模拟结果 - 1" width=800px >}}
 
 对于 $T = 27.3 \degree C$，电压应为 $4.501V$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Simulation%20-%202.avif" caption="概念验证 - Omega 实验室 01 - 6 - 模拟结果 - 2" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Simulation%20-%202.avif" alt="概念验证 - Omega 实验室 01 - 6 - 模拟结果 - 2" caption="概念验证 - Omega 实验室 01 - 6 - 模拟结果 - 2" width=800px >}}
 
 对于 $T = 30.25 \degree C$，电压应为 $4.441V$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Simulation%20-%203.avif" caption="概念验证 - Omega 实验室 01 - 6 - 模拟结果 - 3" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Simulation%20-%203.avif" alt="概念验证 - Omega 实验室 01 - 6 - 模拟结果 - 3" caption="概念验证 - Omega 实验室 01 - 6 - 模拟结果 - 3" width=800px >}}
 
 ### 测量
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Measurement.avif" caption="概念验证 - Omega 实验室 01 - 6 - 测量结果" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Measurement.avif" alt="概念验证 - Omega 实验室 01 - 6 - 测量结果" caption="概念验证 - Omega 实验室 01 - 6 - 测量结果" width=600px >}}
 
 我们使用了示波器中的数学函数：
 
@@ -1106,21 +1106,21 @@ $$
 
 然后，我们在 $24 \degree C$ 下校准了热敏电阻。
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Measurement%20-%202.avif" caption="概念验证 - Omega 实验室 01 - 6 - 测量结果 - 2" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Measurement%20-%202.avif" alt="概念验证 - Omega 实验室 01 - 6 - 测量结果 - 2" caption="概念验证 - Omega 实验室 01 - 6 - 测量结果 - 2" width=800px >}}
 
 之后，我们进行了三次测量：
 
 $V = 4.465V, T = 29.12 \degree C$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Measurement%20-%201.avif" caption="概念验证 - Omega 实验室 01 - 6 - 测量结果 - 1" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Measurement%20-%201.avif" alt="概念验证 - Omega 实验室 01 - 6 - 测量结果 - 1" caption="概念验证 - Omega 实验室 01 - 6 - 测量结果 - 1" width=800px >}}
 
 $V = 4.502V, T = 27.3 \degree C$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Measurement%20-%203.avif" caption="概念验证 - Omega 实验室 01 - 6 - 测量结果 - 3" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Measurement%20-%203.avif" alt="概念验证 - Omega 实验室 01 - 6 - 测量结果 - 3" caption="概念验证 - Omega 实验室 01 - 6 - 测量结果 - 3" width=800px >}}
 
 $V = 4.441V, T = 30.25 \degree C$
 
-{{< figure src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Measurement%20-%204.avif" caption="概念验证 - Omega 实验室 01 - 6 - 测量结果 - 4" width=600px >}}
+{{< image src="Proof%20of%20Concept%20-%20Omega%20Lab%2001%20-%206%20-%20Measurement%20-%204.avif" alt="概念验证 - Omega 实验室 01 - 6 - 测量结果 - 4" caption="概念验证 - Omega 实验室 01 - 6 - 测量结果 - 4" width=800px >}}
 
 ### 讨论
 

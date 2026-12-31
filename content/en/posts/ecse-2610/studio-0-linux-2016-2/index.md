@@ -75,11 +75,11 @@ echo "deb http://security.ubuntu.com/ubuntu focal-security main universe" > /etc
 
 or using Software & Update to add this source
 
-{{< image src="apt-1-view.avif" caption="Software & Update - Other Software" width=640px >}}
+{{< image src="apt-1-view.avif" caption="Software & Update - Other Software" width=800px >}}
 
 click `Add`, and type in `deb http://security.ubuntu.com/ubuntu focal-security main universe`.
 
-{{< image src="apt-2-add-source.avif" caption="Software & Update - Other Software" width=640px >}}
+{{< image src="apt-2-add-source.avif" caption="Software & Update - Other Software" width=800px >}}
 
 Then, update index and install dependencies
 
@@ -159,19 +159,19 @@ chmod +x xsetup
 >
 > You can execute without `sudo`, but the installing folder can not be `opt/Xilinx`, since non root user can not write there. We will cover this later.
 
-{{< image src="xsetup-1-intro.avif" caption="Vivado 2016.2 Installer - Welcome" width=640px >}}
+{{< image src="xsetup-1-intro.avif" caption="Vivado 2016.2 Installer - Welcome" width=760px >}}
 
 Click `Continue` to skip the newer version. And it will gives you a welcome page with supported system information.
 
-{{< image src="xsetup-2-welcome.avif" caption="Vivado 2016.2 Installer - Welcome" width=640px >}}
+{{< image src="xsetup-2-welcome.avif" caption="Vivado 2016.2 Installer - Welcome" width=760px >}}
 
 Ubuntu 24.04.1 is not in the list but it's fine. Click `Next`.
 
-{{< image src="xsetup-3-agree.avif" caption="Vivado 2016.2 Installer - Accept License Agreements" width=640px >}}
+{{< image src="xsetup-3-agree.avif" caption="Vivado 2016.2 Installer - Accept License Agreements" width=760px >}}
 
 Agree all there argument by ticking check boxes, then click `Next`.
 
-{{< image src="xsetup-4-edition.avif" caption="Vivado 2016.2 Installer - Select Edition to Install" width=640px >}}
+{{< image src="xsetup-4-edition.avif" caption="Vivado 2016.2 Installer - Select Edition to Install" width=760px >}}
 
 Vivado HL is now under free liense. So, just pick `Vivado HL WebPACK`. Then, click `Next`.
 
@@ -179,37 +179,37 @@ Vivado HL is now under free liense. So, just pick `Vivado HL WebPACK`. Then, cli
 >
 > [**Xilinx / AMD Downloads**](https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/vivado-design-tools/archive.html)
 
-{{< image src="xsetup-5-parts.avif" caption="Vivado 2016.2 Installer - Vivado HL WebPACK" width=640px >}}
+{{< image src="xsetup-5-parts.avif" caption="Vivado 2016.2 Installer - Vivado HL WebPACK" width=760px >}}
 
 Select the parts you need for your project. ECSE 2610 uses [Basys 3 Artix-7 FPGA Trainer Board](https://digilent.com/shop/basys-3-artix-7-fpga-trainer-board-recommended-for-introductory-users/), so I just checked Artix-7. Then, click `Next`.
 
-{{< image src="xsetup-6-path.avif" caption="Vivado 2016.2 Installer - Select Destination Directory" width=640px >}}
+{{< image src="xsetup-6-path.avif" caption="Vivado 2016.2 Installer - Select Destination Directory" width=760px >}}
 
 We need chose a path to install Vivado 2016.2, `/opt/Xilinx` shows red is because non root user can not write there. You can change it to your user home directory. I will use `/home/james/Xilinx` where `james` is my user name.
 
-{{< image src="xsetup-7-create-path.avif" caption="Vivado 2016.2 Installer - Select Destination Directory" width=640px >}}
+{{< image src="xsetup-7-create-path.avif" caption="Vivado 2016.2 Installer - Select Destination Directory" width=760px >}}
 
 Create the path as it asked. Then, click `Next`.
 
-{{< image src="xsetup-8-summary.avif" caption="Vivado 2016.2 Installer - Installation Summary" width=640px >}}
+{{< image src="xsetup-8-summary.avif" caption="Vivado 2016.2 Installer - Installation Summary" width=760px >}}
 
 Check the summary and click `Next`.
 
-{{< image src="xsetup-9-installing.avif" caption="Vivado 2016.2 Installer - Installation Progress" width=640px >}}
+{{< image src="xsetup-9-installing.avif" caption="Vivado 2016.2 Installer - Installation Progress" width=760px >}}
 
 The installation progress will begin. Sometime, it will gives an error on accessing remote resources. This is due to redirection from Xilinx to AMD. Click `OK` to ignore the warning.
 
-{{< image src="xsetup-10-error-website.avif" caption="Vivado 2016.2 Installer - Installation Progress" width=640px >}}
+{{< image src="xsetup-10-error-website.avif" caption="Vivado 2016.2 Installer - Installation Progress" width=760px >}}
 
 Then, we are done.
 
-{{< image src="xsetup-11-complete.avif" caption="Vivado 2016.2 Installer - Installation Progress" width=640px >}}
+{{< image src="xsetup-11-complete.avif" caption="Vivado 2016.2 Installer - Installation Progress" width=760px >}}
 
 ## Checking
 
 Then, you can open Vivado 2016.2 though desktop shortcuts.
 
-{{< image src="vivado-1-welcome.avif" caption="Vivado 2016.2 - Home" width=640px >}}
+{{< image src="vivado-1-welcome.avif" caption="Vivado 2016.2 - Home" width=800px >}}
 
 ## Uninstall
 

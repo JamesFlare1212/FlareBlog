@@ -192,4 +192,4 @@ nano docker-compose.yml
 
 思路是这样的，参考下面配置即可：
 
-{{< image src="stackDrawing.webp" caption="Stack" width="600px" >}}
+{{< image src="stackDrawing.webp" caption="Stack" width="800px" >}}

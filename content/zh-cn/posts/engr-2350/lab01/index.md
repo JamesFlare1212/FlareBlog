@@ -103,7 +103,7 @@ repost:
 > [!WARNING]
 > 在 Lab 1 原理图中没有5V连接！只有3.3V！这是因为微控制器引脚仅支持3.3V，如果施加5V可能会损坏。确保您在连接此微控制器时不要使用5V！
 
-{{< image src="lab1_schematics.svg" width="480px" caption="Lab 1 原理图" >}}
+{{< image src="lab1_schematics.svg" width="600px" caption="Lab 1 原理图" >}}
 
 RSLK 上的左、右驱动电机由两条输出线控制：**On/Off** 和 **Direction**。**On/Off** 线将使电机开启（高电平）或关闭（低电平），而 **Direction** 引脚表示轮子是否向前旋转（低电平）或向后旋转（高电平）。
 
@@ -153,7 +153,7 @@ RSLK 上的左、右驱动电机由两条输出线控制：**On/Off** 和 **Dire
 
 上面的简单功能描述可以转换成流程图：
 
-{{< image src="lab1_flow.svg" width="480px" caption=" Lab 1 流程图" >}}
+{{< image src="lab1_flow.svg" width="560px" caption=" Lab 1 流程图" >}}
 
 带有红色文本的块表示由 [Lab1Lib 驱动程序库](#lab1lib-driver-library-functions)中的函数提供的功能。
 

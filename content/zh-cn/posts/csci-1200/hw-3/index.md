@@ -75,7 +75,7 @@ $$
 
 我们将使用二维数组来表示 Matrix 类中的数据。由于矩阵可以是任何大小，你需要使用动态内存来完成这个任务。上面的矩阵可以表示如下：
 
-{{< image src="matrix1_array.avif" width="480px" caption="4*3 matrix array representation" >}}
+{{< image src="matrix1_array.avif" width="560px" caption="4*3 matrix array representation" >}}
 
 我们将用 $a_{i,j}$ 表示矩阵 $A$ 中第 $i$ 行第 $j$ 列的值。因此，一般矩阵可以描述为：
 

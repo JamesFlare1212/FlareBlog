@@ -66,7 +66,7 @@ repost:
 
 例如，250Hz、500Hz 和 750Hz 的正弦波求和后，在时域中应该如下所示：
 
-{{< image src="P1-1-b.avif" caption="P1-1-b" width=600px >}}
+{{< image src="P1-1-b.avif" caption="P1-1-b" width=800px >}}
 
 在频域中应为
 
@@ -76,11 +76,11 @@ repost:
 
 ### 模拟
 
-{{< image src="P1-2-a.avif" caption="P1-2-a" width=600px >}}
+{{< image src="P1-2-a.avif" caption="P1-2-a" width=800px >}}
 
-{{< image src="P1-1-b.avif" caption="P1-1-b" width=600px >}}
+{{< image src="P1-1-b.avif" caption="P1-1-b" width=800px >}}
 
-{{< image src="P1-1-a.avif" caption="P1-1-a" width=600px >}}
+{{< image src="P1-1-a.avif" caption="P1-1-a" width=700px >}}
 
 ### 讨论
 
@@ -102,15 +102,15 @@ repost:
 
 让我们加载 [神秘信号音频文件](lab03_mystery_signal.wav)
 
-{{< image src="P2-2-a.avif" caption="P2-2-a" width=600px >}}
+{{< image src="P2-2-a.avif" caption="P2-2-a" width=800px >}}
 
 时域看起来像
 
-{{< image src="P2-1-a.avif" caption="P2-1-a" width=600px >}}
+{{< image src="P2-1-a.avif" caption="P2-1-a" width=800px >}}
 
 频域看起来像
 
-{{< image src="P2-1-b.avif" caption="P2-1-b" width=600px >}}
+{{< image src="P2-1-b.avif" caption="P2-1-b" width=700px >}}
 
 ### 讨论
 
@@ -164,7 +164,7 @@ $$
 
 ### 模拟与讨论
 
-{{< image src="P3-2-a.avif" caption="P3-2-a" width=600px >}}
+{{< image src="P3-2-a.avif" caption="P3-2-a" width=800px >}}
 
 使用峰值查找器，前五个正频率为
 
@@ -178,19 +178,19 @@ $$
 
 然后，使用五个基本波形而不是两个来获得更好的结果
 
-{{< image src="P3-2-b.avif" caption="P3-2-b" width=600px >}}
+{{< image src="P3-2-b.avif" caption="P3-2-b" width=800px >}}
 
 让我们检查一下结果
 
-{{< image src="P3-2-c.avif" caption="P3-2-c" width=600px >}}
+{{< image src="P3-2-c.avif" caption="P3-2-c" width=800px >}}
 
 功率并不完全匹配，因为它们是手动调整的。但它们很接近，并且得到了一个时间域信号重构的结果如下：
 
-{{< image src="P3-2-d.avif" caption="P3-2-d" width=600px >}}
+{{< image src="P3-2-d.avif" caption="P3-2-d" width=800px >}}
 
 将我们的重构信号与原始信号进行比较，它们具有相同的周期和形状。
 
-{{< image src="P2-1-a.avif" caption="P2-1-a" width=600px >}}
+{{< image src="P2-1-a.avif" caption="P2-1-a" width=800px >}}
 
 细节上的不同可能是由于缺少更多基本类型的波形以及基本类型波形的功率差异造成的。
 
@@ -204,7 +204,7 @@ $$
 
 对于高通滤波器
 
-{{< image src="P4-1-b.avif" caption="P4-1-b" width=600px >}}
+{{< image src="P4-1-b.avif" caption="P4-1-b" width=585px >}}
 
 ### 描述
 
@@ -240,7 +240,7 @@ $$
 
 我们得到了一个大约为 82.37 kHz 的截止频率。
 
-{{< image src="P4-3-a-b.avif" caption="P4-3-a-b" width=600px >}}
+{{< image src="P4-3-a-b.avif" caption="P4-3-a-b" width=800px >}}
 
 对于高通滤波器
 
@@ -248,7 +248,7 @@ $$
 
 我们得到了一个大约为 80.69 kHz 的截止频率。
 
-{{< image src="P4-3-b-b.avif" caption="P4-3-b-b" width=600px >}}
+{{< image src="P4-3-b-b.avif" caption="P4-3-b-b" width=800px >}}
 
 ### 测量
 
@@ -258,7 +258,7 @@ $$
 
 我们得到了一个大约为 79.48 kHz 的截止频率。
 
-{{< image src="P4-4-a.avif" caption="P4-4-a" width=600px >}}
+{{< image src="P4-4-a.avif" caption="P4-4-a" width=800px >}}
 
 对于高通滤波器
 
@@ -266,7 +266,7 @@ $$
 
 我们得到了一个大约为 80.98 kHz 的截止频率。
 
-{{< image src="P4-4-b.avif" caption="P4-4-b" width=600px >}}
+{{< image src="P4-4-b.avif" caption="P4-4-b" width=800px >}}
 
 ### 讨论
 
@@ -280,15 +280,15 @@ $$
 
 ### 分析
 
-{{< image src="P5-1-a.avif" caption="P5-1-a" width=600px >}}
+{{< image src="P5-1-a.avif" caption="P5-1-a" width=800px >}}
 
-{{< image src="P5-1-b.avif" caption="P5-1-b" width=600px >}}
+{{< image src="P5-1-b.avif" caption="P5-1-b" width=800px >}}
 
 我们使用高通和低通滤波器将信号中的两个频率分开。我们将这两个频率、原始信号以及它们的求和输入频谱分析仪，可以看到两个过滤后的频率之和与原始信号匹配。
 
 然后，我们用 [splay](splay.zip) 指出了主要频率
 
-{{< image src="P5-2-a.avif" caption="P5-2-a" width=600px >}}
+{{< image src="P5-2-a.avif" caption="P5-2-a" width=700px >}}
 
 它们是
 
@@ -299,11 +299,11 @@ $$
 
 然后，我们进行了重构。
 
-{{< image src="P5-2-b.avif" caption="P5-2-b" width=600px >}}
+{{< image src="P5-2-b.avif" caption="P5-2-b" width=800px >}}
 
 它们具有相同的形状和频域表示。
 
-{{< image src="P5-2-d.avif" caption="P5-2-d" width=600px >}}
+{{< image src="P5-2-d.avif" caption="P5-2-d" width=800px >}}
 
 ## 6. 过滤或隔离信号中特定频率范围的概念
 
@@ -315,7 +315,7 @@ $$
 
 我们模拟了一个低通滤波器。红色是原始信号，黑色是经过过滤的信号。如图所示，部分信号被移除。
 
-{{< image src="P6-2-a.avif" caption="P6-2-a" width=600px >}}
+{{< image src="P6-2-a.avif" caption="P6-2-a" width=800px >}}
 
 根据公式
 
@@ -336,11 +336,11 @@ $$
 
 我们的音频文件是《玛丽有只小羊羔》。我们希望听到一个更高音调的版本。
 
-{{< image src="P6-1-a.avif" caption="P6-1-a" width=600px >}}
+{{< image src="P6-1-a.avif" caption="P6-1-a" width=800px >}}
 
 通过应用从 800Hz 到 1700Hz 的带通滤波器，我们可以移除部分信号并听到声音。我们隔离了一个特定的、更高音调范围的声音。
 最终得到了一个更高音调版本的歌曲，并且伴随着一些高音刺耳声。更高的音调版本也更轻。
 
-{{< image src="P6-1-b.avif" caption="P6-1-b" width=600px >}}
+{{< image src="P6-1-b.avif" caption="P6-1-b" width=800px >}}
 
-{{< image src="P6-1-c.avif" caption="P6-1-c" width=600px >}}
+{{< image src="P6-1-c.avif" caption="P6-1-c" width=700px >}}

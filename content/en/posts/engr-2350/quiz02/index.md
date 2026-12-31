@@ -79,7 +79,7 @@ The divider must be an integer, so we need round up to $\boxed{2}$
 ## Q2 Basic GPIO
 
 > Answer the following questions about GPIO functionality and usage considering the circuit as provided below.
-> {{< image src="q2-gpio.avif" width="480px" caption="Q2 Basic GPIO Pin Out" >}}
+> {{< image src="q2-gpio.avif" width="560px" caption="Q2 Basic GPIO Pin Out" >}}
 
 ## Q2.1
 

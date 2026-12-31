@@ -254,11 +254,11 @@ Flash Attention是必开的，KV Cache我建议选`q8_0`，实测发现`q4_0`会
 
 要在Windows 11中设置环境变量，需要进入“高级系统设置”，
 
-{{< image src="system-properties.avif" width="320px" caption="System Properties" >}}
+{{< image src="system-properties.avif" width="400px" caption="System Properties" >}}
 
 然后选择“环境变量”，之后选择“新建”。重启Ollama使其生效。
 
-{{< image src="environment-variables.avif" width="480px" caption="Environment Variables" >}}
+{{< image src="environment-variables.avif" width="600px" caption="Environment Variables" >}}
 
 ### MacOS
 

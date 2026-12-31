@@ -103,7 +103,7 @@ The first day of this lab consists of building the hardware required, producing 
 > [!WARNING]
 > There are no 5V connections within Lab 1 Schematic, only 3.3V! This is because the microcontroller pins are only 3.3V tolerant and will likely fail if 5V is applied to them. Ensure that you never use 5V when connecting to this microcontroller!
 
-{{< image src="lab1_schematics.svg" width="480px" caption="Lab 1 Circuit Schematic" >}}
+{{< image src="lab1_schematics.svg" width="600px" caption="Lab 1 Circuit Schematic" >}}
 
 Both the left and right drive motors on the RSLK are controlled by two output lines: **On/Off** and **Direction**. The **On/Off** line will turn the motor on (High) or off (Low) whereas the **Direction** pin indicates if the wheel should rotate forward (Low) or reverse (High).
 
@@ -154,7 +154,7 @@ Each time a bumper button is pressed, **LEDFR** and **LEDFL** should switch off 
 
 The simple functional description above can be translated into a flow diagram:
 
-{{< image src="lab1_flow.svg" width="480px" caption=" Lab 1 Flowchart" >}}
+{{< image src="lab1_flow.svg" width="560px" caption=" Lab 1 Flowchart" >}}
 
 Blocks with red text indicate functionality provided by functions within the [Lab1Lib Driver Library](#lab1lib-driver-library-functions).
 

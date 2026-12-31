@@ -197,4 +197,4 @@ After that, we need to configure the reverse proxy. Remember to configure WebSoc
 
 The idea is like this. You can refer to the configuration below:
 
-{{< image src="stackDrawing.webp" caption="Stack" width="600px" >}}
+{{< image src="stackDrawing.webp" caption="Stack" width="800px" >}}

@@ -113,7 +113,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 水魔法
 
-{{< image src="hydroCode.avif" width="450px" caption="水魔法" >}}
+{{< image src="hydroCode.avif" width="560px" caption="水魔法" >}}
 
 作者：steelplate（QQ 457215551）
 
@@ -135,9 +135,9 @@ This Post is Rewrited from 《元素法典》.
 
 ### 空间法
 
-{{< image src="spaceCode.avif" width="450px" caption="空间法" >}}
+{{< image src="spaceCode.avif" width="560px" caption="空间法" >}}
 
-{{< image src="spaceCodeB.avif" width="450px" caption="空间法 2" >}}
+{{< image src="spaceCodeB.avif" width="560px" caption="空间法 2" >}}
 
 作者：steelplate（QQ 457215551）
 
@@ -215,7 +215,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 流沙法
 
-{{< image src="sandCode.avif" width="450px" caption="流沙法" >}}
+{{< image src="sandCode.avif" width="560px" caption="流沙法" >}}
 
 作者：咸咸咸鱼（QQ 87153289）
 
@@ -233,7 +233,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 白骨法
 
-{{< image src="whiteBondCode.avif" width="450px" caption="白骨法" >}}
+{{< image src="whiteBondCode.avif" width="560px" caption="白骨法" >}}
 
 作者：咸咸咸鱼（QQ 87153289）
 
@@ -253,7 +253,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 星空法
 
-{{< image src="starSkyCode.avif" width="450px" caption="星空法" >}}
+{{< image src="starSkyCode.avif" width="560px" caption="星空法" >}}
 
 作者：symb（QQ 914635985）
 
@@ -291,7 +291,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 森林冰
 
-{{< image src="forzenForestCode.avif" width="450px" caption="森林冰" >}}
+{{< image src="forzenForestCode.avif" width="560px" caption="森林冰" >}}
 
 作者：大猫（QQ 2438380346）
 
@@ -309,7 +309,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 幻之时
 
-{{< image src="timeDreamCode.avif" width="450px" caption="幻之时" >}}
+{{< image src="timeDreamCode.avif" width="560px" caption="幻之时" >}}
 
 作者：天域（QQ 799855103）
 
@@ -327,7 +327,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 雷男法
 
-{{< image src="lightingManCode.avif" width="450px" caption="雷男法" >}}
+{{< image src="lightingManCode.avif" width="560px" caption="雷男法" >}}
 
 作者：幻想紫鲤鱼（QQ 1251966608）
 
@@ -365,7 +365,7 @@ tips：可加入 Facing the lens 来固定姿势（AI 不会让翅膀永远长�
 
 ### 苇名法
 
-{{< image src="reedFieldCode.avif" width="450px" caption="苇名法" >}}
+{{< image src="reedFieldCode.avif" width="560px" caption="苇名法" >}}
 
 咸咸咸鱼（QQ 87153289）
 
@@ -385,7 +385,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 自然法
 
-{{< image src="natureCode.avif" width="450px" caption="自然法" >}}
+{{< image src="natureCode.avif" width="560px" caption="自然法" >}}
 
 作者：半生为夏甗麦至冬（QQ 167894905）
 
@@ -405,7 +405,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 冰系改
 
-{{< image src="iceCodeMod2.avif" width="450px" caption="冰系改" >}}
+{{< image src="iceCodeMod2.avif" width="560px" caption="冰系改" >}}
 
 作者：离露（QQ 1123820886）
 
@@ -443,7 +443,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 虹彩法
 
-{{< image src="rainbowCode.avif" width="450px" caption="虹彩法" >}}
+{{< image src="rainbowCode.avif" width="560px" caption="虹彩法" >}}
 
 作者：腰刀机（QQ 2489464602）
 
@@ -467,7 +467,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 暗锁法
 
-{{< image src="darkChainCode.avif" width="450px" caption="暗锁法" >}}
+{{< image src="darkChainCode.avif" width="560px" caption="暗锁法" >}}
 
 作者：腰刀机（QQ 2489464602）
 
@@ -485,7 +485,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 星冰乐
 
-{{< image src="starIceCode.avif" width="450px" caption="星冰乐" >}}
+{{< image src="starIceCode.avif" width="560px" caption="星冰乐" >}}
 
 作者：symb（QQ 914635985）
 
@@ -503,7 +503,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 火烧云
 
-{{< image src="flameCloudCode.avif" width="450px" caption="火烧云" >}}
+{{< image src="flameCloudCode.avif" width="560px" caption="火烧云" >}}
 
 作者：symb（QQ 914635985）
 
@@ -521,9 +521,9 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 城堡法
 
-{{< image src="castleCode.avif" width="450px" caption="城堡法" >}}
+{{< image src="castleCode.avif" width="560px" caption="城堡法" >}}
 
-{{< image src="castleCodeB.avif" width="450px" caption="城堡法 2" >}}
+{{< image src="castleCodeB.avif" width="560px" caption="城堡法 2" >}}
 
 作者：symb（QQ 914635985）
 
@@ -543,7 +543,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 雪月法
 
-{{< image src="snowMoonCode.avif" width="450px" caption="雪月法" >}}
+{{< image src="snowMoonCode.avif" width="560px" caption="雪月法" >}}
 
 作者：symb（QQ 914635985）
 
@@ -581,7 +581,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 黄昏法
 
-{{< image src="duskCode.avif" width="450px" caption="黄昏法" >}}
+{{< image src="duskCode.avif" width="560px" caption="黄昏法" >}}
 
 作者：半生为夏甗麦至冬（QQ 167894905）
 
@@ -619,7 +619,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 泡泡法
 
-{{< image src="bubbleCode.avif" width="450px" caption="泡泡法" >}}
+{{< image src="bubbleCode.avif" width="560px" caption="泡泡法" >}}
 
 作者：Pumpkinhn（QQ 1013239829）
 
@@ -674,7 +674,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 森火法
 
-{{< image src="flameForestCode.avif" width="450px" caption="森火法" >}}
+{{< image src="flameForestCode.avif" width="560px" caption="森火法" >}}
 
 作者：大猫（QQ 2438380346）
 
@@ -692,7 +692,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 废土法
 
-{{< image src="ruinCode.avif" width="450px" caption="废土法" >}}
+{{< image src="ruinCode.avif" width="560px" caption="废土法" >}}
 
 作者：易者（QQ 1608090027）
 
@@ -790,7 +790,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 水森法
 
-{{< image src="hydroForestCode.avif" width="450px" caption="水森法" >}}
+{{< image src="hydroForestCode.avif" width="560px" caption="水森法" >}}
 
 作者：凌霜雪猫（QQ 3347185525）
 
@@ -810,7 +810,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 冰火法
 
-{{< image src="fireIceCode.avif" width="450px" caption="冰火法" >}}
+{{< image src="fireIceCode.avif" width="560px" caption="冰火法" >}}
 
 作者：風華-桜雪（QQ 416179437）
 
@@ -870,7 +870,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 水下法
 
-{{< image src="subWaterCode.avif" width="450px" caption="水下法" >}}
+{{< image src="subWaterCode.avif" width="560px" caption="水下法" >}}
 
 作者：ᵐᵃʰⁱʳᵘ（QQ 1273348952）
 
@@ -890,9 +890,9 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 秘境法
 
-{{< image src="legendaryCode.avif" width="450px" caption="秘境法" >}}
+{{< image src="legendaryCode.avif" width="560px" caption="秘境法" >}}
 
-{{< image src="legendaryCodeB.avif" width="450px" caption="秘境法 2" >}}
+{{< image src="legendaryCodeB.avif" width="560px" caption="秘境法 2" >}}
 
 作者：凌霜雪猫（QQ 3347185525）
 
@@ -912,7 +912,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 摄影法
 
-{{< image src="photographyCode.avif" width="450px" caption="摄影法" >}}
+{{< image src="photographyCode.avif" width="560px" caption="摄影法" >}}
 
 作者：半生为夏甗麦至冬（QQ 167894905）
 
@@ -934,7 +934,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 望穿水
 
-{{< image src="floatWaterCode.avif" width="450px" caption="望穿水" >}}
+{{< image src="floatWaterCode.avif" width="560px" caption="望穿水" >}}
 
 作者：丽普露·洛斯达（QQ 869581936）
 
@@ -956,7 +956,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 天选术
 
-{{< image src="princessCode.avif" width="450px" caption="天选术" >}}
+{{< image src="princessCode.avif" width="560px" caption="天选术" >}}
 
 作者：丽普露·洛斯达（QQ 869581936）
 
@@ -998,7 +998,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 血魔法
 
-{{< image src="bloodCode.avif" width="450px" caption="血魔法" >}}
+{{< image src="bloodCode.avif" width="560px" caption="血魔法" >}}
 
 作者：千秋夢（QQ 1798780261）
 
@@ -1022,7 +1022,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 {{< image src="detailedCode.avif" width="250px" caption="绚丽术" >}}
 
-{{< image src="detailedCodeB.avif" width="450px" caption="绚丽术 2" >}}
+{{< image src="detailedCodeB.avif" width="560px" caption="绚丽术 2" >}}
 
 作者：凌霜雪猫（QQ 3347185525）
 
@@ -1044,7 +1044,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 唤龙术
 
-{{< image src="callDragonCode.avif" width="450px" caption="唤龙术" >}}
+{{< image src="callDragonCode.avif" width="560px" caption="唤龙术" >}}
 
 作者：Phoebe（QQ 3101516445）
 
@@ -1066,7 +1066,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 龙机法
 
-{{< image src="roboDragonCode.avif" width="450px" caption="龙机法" >}}
+{{< image src="roboDragonCode.avif" width="560px" caption="龙机法" >}}
 
 作者：孤辰Null（QQ 2659055918）
 
@@ -1088,7 +1088,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 战姬法
 
-{{< image src="roboArmorSoldierCode.avif" width="450px" caption="战姬法" >}}
+{{< image src="roboArmorSoldierCode.avif" width="560px" caption="战姬法" >}}
 
 作者：alleoha（QQ 3355401391）
 
@@ -1108,7 +1108,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 炼银术
 
-{{< image src="silverCode.avif" width="450px" caption="炼银术" >}}
+{{< image src="silverCode.avif" width="560px" caption="炼银术" >}}
 
 作者：孤辰Null（QQ 2659055918）
 
@@ -1132,7 +1132,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 星源法
 
-{{< image src="galaxyCode.avif" width="450px" caption="星源法" >}}
+{{< image src="galaxyCode.avif" width="560px" caption="星源法" >}}
 
 作者：樱の雪（QQ 2923350844）
 
@@ -1172,7 +1172,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 浮世绘
 
-{{< image src="washCode.avif" width="450px" caption="浮世绘" >}}
+{{< image src="washCode.avif" width="560px" caption="浮世绘" >}}
 
 作者：老年痴呆的疾风法师（QQ 1431322374）
 
@@ -1212,7 +1212,7 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 冬雪法
 
-{{< image src="winterSnowCode.avif" width="450px" caption="冬雪法" >}}
+{{< image src="winterSnowCode.avif" width="560px" caption="冬雪法" >}}
 
 作者：陌桦（QQ 2503681391）
 
@@ -1232,9 +1232,9 @@ jpeg artifacts,signature, watermark, username, blurry, artist name, bad feet, ns
 
 ### 刻刻帝
 
-{{< image src="timePrincessCode.avif" width="450px" caption="刻刻帝" >}}
+{{< image src="timePrincessCode.avif" width="560px" caption="刻刻帝" >}}
 
-{{< image src="timePrincessCodeB.avif" width="450px" caption="刻刻帝 2" >}}
+{{< image src="timePrincessCodeB.avif" width="560px" caption="刻刻帝 2" >}}
 
 作者：离露（QQ 1123820886）
 

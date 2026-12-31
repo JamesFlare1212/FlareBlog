@@ -62,7 +62,7 @@ repost:
 
 让我们选择两个电阻。第一个是：
 
-{{< figure src="P1-1-b.avif" caption="P1-1-b" width=600px >}}
+{{< image src="P1-1-b.avif" alt="P1-1-b" caption="P1-1-b" width=600px >}}
 
 四色环代码：橙、橙、棕、金
 
@@ -74,7 +74,7 @@ $$
 
 检查一下：
 
-{{< image src="P1-1-b-2.avif" caption="P1-1-b-2" width=600px >}}
+{{< image src="P1-1-b-2.avif" caption="P1-1-b-2" width=700px >}}
 
 第二个是：
 
@@ -90,7 +90,7 @@ $$
 
 检查一下：
 
-{{< image src="P1-1-c-2.avif" caption="P1-1-c-2" width=600px >}}
+{{< image src="P1-1-c-2.avif" caption="P1-1-c-2" width=700px >}}
 
 ### 分析
 
@@ -100,11 +100,11 @@ $$
 
 如果我们取 $R_1 = 10 \Omega$，$R_2 = 100 \Omega$（如仿真设置）。我们应得到：
 
-{{< image src="P1-2-a.avif" caption="P1-2-a" width=600px >}}
+{{< image src="P1-2-a.avif" caption="P1-2-a" width=800px >}}
 
 如果我们将它们一起绘制，则得到
 
-{{< image src="P1-2-b.avif" caption="P1-2-b" width=600px >}}
+{{< image src="P1-2-b.avif" caption="P1-2-b" width=800px >}}
 
 这里是数据表：
 
@@ -119,7 +119,7 @@ $$
 
 ### 模拟
 
-{{< image src="P1-3-a.avif" caption="P1-3-a" width=600px >}}
+{{< image src="P1-3-a.avif" caption="P1-3-a" width=800px >}}
 
 ### 测量
 
@@ -143,7 +143,7 @@ $$
 
 对于 $V+ = 0.5V$，我们得到：
 
-{{< image src="P1-4-c.avif" caption="P1-4-c" width=600px >}}
+{{< image src="P1-4-c.avif" caption="P1-4-c" width=800px >}}
 
 {{< image src="P1-4-c-2.avif" caption="P1-4-c-2" width=600px >}}
 
@@ -190,7 +190,7 @@ grid on;
 
 我们得到了 $R1$ 和 $R2$ 的曲线：
 
-{{< image src="P1-4-d.svg" caption="P1-4-d" width=600px >}}
+{{< image src="P1-4-d.svg" caption="P1-4-d" width=700px >}}
 
 现在，让我们为两者创建拟合线。需要找到斜率（$R = V/I$）。为此，我们稍微修改了代码如下：
 
@@ -251,7 +251,7 @@ grid on;
 
 以及曲线图：
 
-{{< image src="P1-4-e.svg" caption="P1-4-e" width=600px >}}
+{{< image src="P1-4-e.svg" caption="P1-4-e" width=700px >}}
 
 检查这个结果，从万用表的读数来看
 
@@ -292,11 +292,11 @@ grid on;
 
 我们将其绘制到标准二极管 IV 特性图中，得到
 
-{{< image src="P2-2-a.avif" caption="P2-2-a" width=600px >}}
+{{< image src="P2-2-a.avif" caption="P2-2-a" width=570px >}}
 
 ### 模拟
 
-{{< image src="P3-3-a.avif" caption="P2-3-a" width=600px >}}
+{{< image src="P3-3-a.avif" caption="P2-3-a" width=800px >}}
 
 1N914 的开启电压约为 $0.7V$
 
@@ -306,7 +306,7 @@ grid on;
 
 我们创建了一个三角波，如图所示：
 
-{{< image src="P3-4-b.avif" caption="P3-4-b" width=600px >}}
+{{< image src="P3-4-b.avif" caption="P3-4-b" width=800px >}}
 
 幅度为 5V（10V 峰峰值），频率为 200 Hz，相位为 90 度。
 
@@ -316,11 +316,11 @@ grid on;
 C1/330*1000
 ```
 
-{{< image src="P3-4-b-2.avif" caption="P3-4-b-2" width=600px >}}
+{{< image src="P3-4-b-2.avif" caption="P3-4-b-2" width=800px >}}
 
 以及 IV 曲线：
 
-{{< image src="P3-4-b-3.avif" caption="P3-4-b-3" width=600px >}}
+{{< image src="P3-4-b-3.avif" caption="P3-4-b-3" width=800px >}}
 
 使用以下 MATLAB 代码，我们得到
 
@@ -343,7 +343,7 @@ grid on;
 
 我们得到
 
-{{< image src="P2-4-c-2.svg" caption="P2-4-c-2" width=600px >}}
+{{< image src="P2-4-c-2.svg" caption="P2-4-c-2" width=700px >}}
 
 ### 讨论
 
@@ -377,11 +377,11 @@ grid on;
 
 我们将其绘制到标准二极管 IV 特性图中，得到
 
-{{< image src="P2-2-a.avif" caption="P2-2-a" width=600px >}}
+{{< image src="P2-2-a.avif" caption="P2-2-a" width=570px >}}
 
 ### 模拟
 
-{{< image src="P3-3-a.avif" caption="P3-3-a" width=600px >}}
+{{< image src="P3-3-a.avif" caption="P3-3-a" width=800px >}}
 
 1N914 的开启电压约为 $0.7V$
 
@@ -391,7 +391,7 @@ grid on;
 
 我们创建了一个三角波，如图所示：
 
-{{< image src="P3-4-b.avif" caption="P3-4-b" width=600px >}}
+{{< image src="P3-4-b.avif" caption="P3-4-b" width=800px >}}
 
 幅度为 5V（10V 峰峰值），频率为 200 Hz，相位为 90 度。
 
@@ -401,11 +401,11 @@ grid on;
 C1/330*1000
 ```
 
-{{< image src="P3-4-b-2.avif" caption="P3-4-b-2" width=600px >}}
+{{< image src="P3-4-b-2.avif" caption="P3-4-b-2" width=800px >}}
 
 以及 IV 曲线：
 
-{{< image src="P3-4-b-3.avif" caption="P3-4-b-3" width=600px >}}
+{{< image src="P3-4-b-3.avif" caption="P3-4-b-3" width=800px >}}
 
 使用以下 MATLAB 代码，我们得到
 
@@ -428,7 +428,7 @@ grid on;
 
 我们得到
 
-{{< image src="P2-4-c-2.svg" caption="P2-4-c-2" width=600px >}}
+{{< image src="P2-4-c-2.svg" caption="P2-4-c-2" width=700px >}}
 
 ### 讨论
 
@@ -477,7 +477,7 @@ fprintf('在随机选择的点（I2 = %.4f, V2 = %.4f）和（I1 = %.4f, V1 = %.
 
 ### 分析
 
-{{< image src="P4-2-a.avif" caption="P4-2-a" width=600px >}}
+{{< image src="P4-2-a.avif" caption="P4-2-a" width=500px >}}
 
 为了简化我们的生活，我将一些方程重写为 $\LaTeX$。
 
@@ -547,7 +547,7 @@ disp(x);
 
 ### 模拟
 
-{{< image src="P4-3-a.avif" caption="P4-3-a" width=600px >}}
+{{< image src="P4-3-a.avif" caption="P4-3-a" width=800px >}}
 
 ### 测量
 
@@ -574,11 +574,11 @@ disp(x);
 
 ### 构建模块
 
-{{< image src="P5-3-a.avif" caption="P5-3-a" width=600px >}}
+{{< image src="P5-3-a.avif" caption="P5-3-a" width=800px >}}
 
 ### 分析
 
-{{< image src="P5-2-a.avif" caption="P5-2-a" width=600px >}}
+{{< image src="P5-2-a.avif" caption="P5-2-a" width=500px >}}
 
 为了简化我们的生活，我将一些方程重写为 $\LaTeX$。
 
@@ -632,7 +632,7 @@ $$
 
 ### 模拟
 
-{{< image src="P5-3-a.avif" caption="P5-3-a" width=600px >}}
+{{< image src="P5-3-a.avif" caption="P5-3-a" width=800px >}}
 
 ### 测量
 
@@ -654,7 +654,7 @@ $$
 
 ### 构建模块
 
-{{< image src="P6-1-a.avif" caption="P6-1-a" width=600px >}}
+{{< image src="P6-1-a.avif" caption="P6-1-a" width=563px >}}
 
 ### 分析
 一个非反相比较器的传递函数为：
@@ -683,9 +683,9 @@ $$
 
 ### 模拟
 
-{{< image src="P6-3-b.avif" caption="P6-3-b" width=600px >}}
+{{< image src="P6-3-b.avif" caption="P6-3-b" width=563px >}}
 
-{{< image src="P6-3-a.avif" caption="P6-3-a" width=600px >}}
+{{< image src="P6-3-a.avif" caption="P6-3-a" width=800px >}}
 
 ### 测量
 
@@ -707,7 +707,7 @@ $$
 
 ### 分析
 
-{{< image src="P8-2-a.avif" caption="P8-2-a" width=600px >}}
+{{< image src="P8-2-a.avif" caption="P8-2-a" width=581px >}}
 
 求和放大器电路的传递函数如下：
 
@@ -730,7 +730,7 @@ $$
 
 {{< image src="P8-3-a.avif" caption="P8-3-a" width=600px >}}
 
-{{< image src="P5-3-b.avif" caption="P5-3-b" width=600px >}}
+{{< image src="P5-3-b.avif" caption="P5-3-b" width=800px >}}
 
 ### 测量
 
@@ -744,11 +744,11 @@ $$
 
 我们使用信号发生器生成两个频率分别为 $500 \; \text{Hz}$ 和 $1K \; \text{Hz}$ 的正弦波。
 
-{{< image src="P8-4-b.avif" caption="P8-4-b" width=600px >}}
+{{< image src="P8-4-b.avif" caption="P8-4-b" width=800px >}}
 
 并使用示波器通道 1+ 检查输出波形
 
-{{< image src="P8-4-c.avif" caption="P8-4-c" width=600px >}}
+{{< image src="P8-4-c.avif" caption="P8-4-c" width=800px >}}
 
 ### 讨论
 
@@ -766,7 +766,7 @@ $$
 
 ### 分析
 
-{{< image src="P8-2-a.avif" caption="P8-2-a" width=600px >}}
+{{< image src="P8-2-a.avif" caption="P8-2-a" width=581px >}}
 
 求和放大器电路的传递函数如下：
 
@@ -789,7 +789,7 @@ $$
 
 {{< image src="P8-3-a.avif" caption="P8-3-a" width=600px >}}
 
-{{< image src="P5-3-b.avif" caption="P5-3-b" width=600px >}}
+{{< image src="P5-3-b.avif" caption="P5-3-b" width=800px >}}
 
 ### 测量
 
@@ -803,11 +803,11 @@ $$
 
 并使用信号发生器生成两个频率分别为 $500 \; \text{Hz}$ 和 $1K \; \text{Hz}$ 的正弦波。
 
-{{< image src="P8-4-b.avif" caption="P8-4-b" width=600px >}}
+{{< image src="P8-4-b.avif" caption="P8-4-b" width=800px >}}
 
 并使用示波器通道 1+ 检查输出波形
 
-{{< image src="P8-4-c.avif" caption="P8-4-c" width=600px >}}
+{{< image src="P8-4-c.avif" caption="P8-4-c" width=800px >}}
 
 ### 讨论
 

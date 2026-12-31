@@ -73,11 +73,11 @@ czp's blog在文章[用凝聚力购买 P 社游戏 DLC](https://www.hiczp.com/yo
 
 完成后运行 `CreamInstaller.exe`。扫描选中群星
 
-{{< image src="creaminstaller-scan.avif" width="680px" caption="CreamInstaller - Scan" >}}
+{{< image src="creaminstaller-scan.avif" width="760px" caption="CreamInstaller - Scan" >}}
 
 加载并勾选对应DLC，这里不建议勾选使用 SmokeAPI
 
-{{< image src="creaminstaller-load.avif" width="680px" caption="CreamInstaller - Load" >}}
+{{< image src="creaminstaller-load.avif" width="760px" caption="CreamInstaller - Load" >}}
 
 最后生成并安装
 

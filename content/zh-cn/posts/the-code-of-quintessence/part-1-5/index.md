@@ -117,7 +117,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 暗鸦法
 
-{{< image src="darkCrowCode.avif" width="450px" caption="暗鸦法" >}}
+{{< image src="darkCrowCode.avif" width="560px" caption="暗鸦法" >}}
 
 作者：JMikuer♚楠
 
@@ -140,7 +140,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 花火法基础
 
-{{< image src="fireworksCode.avif" width="450px" caption="花火法基础" >}}
+{{< image src="fireworksCode.avif" width="560px" caption="花火法基础" >}}
 
 作者：Phoebe（QQ 3101516445 ）
 
@@ -162,7 +162,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 星之彩
 
-{{< image src="bubbleGalaxyCode.avif" width="450px" caption="星之彩" >}}
+{{< image src="bubbleGalaxyCode.avif" width="560px" caption="星之彩" >}}
 
 作者：東雲
 
@@ -184,7 +184,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 沉入星海
 
-{{< image src="sunkGalaxyCode.avif" width="450px" caption="沉入星海" >}}
+{{< image src="sunkGalaxyCode.avif" width="560px" caption="沉入星海" >}}
 
 作者：東雲
 
@@ -212,7 +212,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 百溺法
 
-{{< image src="bloodPoolCode.avif" width="450px" caption="百溺法" >}}
+{{< image src="bloodPoolCode.avif" width="560px" caption="百溺法" >}}
 
 作者：药隐
 
@@ -242,7 +242,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 辉煌阳光法
 
-{{< image src="glowSunCode.avif" width="450px" caption="辉煌阳光法" >}}
+{{< image src="glowSunCode.avif" width="560px" caption="辉煌阳光法" >}}
 
 作者：千夜（QQ：1067134933）
 
@@ -270,7 +270,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 星鬓法
 
-{{< image src="hairGalaxyCode.avif" width="450px" caption="星鬓法" >}}
+{{< image src="hairGalaxyCode.avif" width="560px" caption="星鬓法" >}}
 
 作者：Gloaming （QQ2762215011）
 
@@ -324,7 +324,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 星天使
 
-{{< image src="angelCode.avif" width="450px" caption="星天使" >}}
+{{< image src="angelCode.avif" width="560px" caption="星天使" >}}
 
 作者：東雲
 
@@ -388,7 +388,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 人鱼法
 
-{{< image src="fisherCode.avif" width="450px" caption="人鱼法" >}}
+{{< image src="fisherCode.avif" width="560px" caption="人鱼法" >}}
 
 作者：岚心
 
@@ -410,7 +410,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 末日
 
-{{< image src="ashCode.avif" width="450px" caption="末日" >}}
+{{< image src="ashCode.avif" width="560px" caption="末日" >}}
 
 作者：某驾校校长
 
@@ -432,7 +432,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 碎梦
 
-{{< image src="brokenDreamCode.avif" width="450px" caption="碎梦" >}}
+{{< image src="brokenDreamCode.avif" width="560px" caption="碎梦" >}}
 
 作者：某驾校校长
 
@@ -458,7 +458,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 幻碎梦
 
-{{< image src="segDreamCode.avif" width="450px" caption="幻碎梦" >}}
+{{< image src="segDreamCode.avif" width="560px" caption="幻碎梦" >}}
 
 作者：离露（QQ：1123820886 ）
 
@@ -480,7 +480,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 血法改
 
-{{< image src="bloodCodeModB.avif" width="450px" caption="血法改" >}}
+{{< image src="bloodCodeModB.avif" width="560px" caption="血法改" >}}
 
 作者：千秋夢（QQ：1798780261 ）
 
@@ -502,7 +502,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 留影术
 
-{{< image src="shadeCode.avif" width="450px" caption="留影术" >}}
+{{< image src="shadeCode.avif" width="560px" caption="留影术" >}}
 
 作者：黄砂
 
@@ -526,7 +526,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 西幻术
 
-{{< image src="dreamGuardenCode.avif" width="450px" caption="西幻术" >}}
+{{< image src="dreamGuardenCode.avif" width="560px" caption="西幻术" >}}
 
 作者：凌霜雪猫
 
@@ -549,7 +549,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 星语术
 
-{{< image src="planetaryCode.avif" width="450px" caption="星语术" >}}
+{{< image src="planetaryCode.avif" width="560px" caption="星语术" >}}
 
 作者：橘貓001（QQ：2845651288 ）
 
@@ -591,7 +591,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 飘花法
 
-{{< image src="floatFlowerCode.avif" width="450px" caption="飘花法" >}}
+{{< image src="floatFlowerCode.avif" width="560px" caption="飘花法" >}}
 
 作者：低吟浅唱27
 
@@ -613,7 +613,7 @@ This Post is Rewrited from 《元素法典》.
 
 ### 冰霜龙息
 
-{{< image src="forzenDargonCode.avif" width="450px" caption="冰霜龙息" >}}
+{{< image src="forzenDargonCode.avif" width="560px" caption="冰霜龙息" >}}
 
 作者：東雲
 
